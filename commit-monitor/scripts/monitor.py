@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Poll configured public GitHub branches and render RSS/Atom feeds."""
+import json, os, time, urllib.request, urllib.error, urllib.parse, hashlib
+from datetime import datetime, timezone
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = ROOT / 'config/repos.json'
+STATE = ROOT / 'data/state.json'
+PUBLIC = ROOT / 'public'
+TOKEN = os.getenv('GH_TOKEN') or os.getenv('GITHUB_TOKEN')
+
+repos = json.loads(CONFIG.read_text(encoding='utf-8'))
+state = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {"targets":{},"items":[]}
+state.setdefault('targets', {})
+state.setdefault('items', [])
+known = {x['id'] for x in state['items']}
+new_items = []
+
+for target in repos:
+    repo, branch = target['repo'], target['branch']
+    key = repo + '@' + branch
+    old = state['targets'].get(key, {})
+    first_seen = not bool(old)
+    url = f'https://api.github.com/repos/{repo}/commits?sha={urllib.parse.quote(branch)}&per_page=30'
+    headers = {'Accept':'application/vnd.github+json','User-Agent':'commit-feed-monitor/1.0'}
+    if TOKEN: headers['Authorization'] = 'Bearer ' + TOKEN
+    if old.get('etag'): headers['If-None-Match'] = old['etag']
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            payload = json.loads(resp.read().decode('utf-8'))
+            etag = resp.headers.get('ETag')
+        state['targets'][key] = {'etag':etag, 'last_sha': payload[0]['sha'] if payload else old.get('last_sha')}
+        if first_seen:
+            payload = payload[:1]
+        for c in payload:
+            sha = c['sha']; cid = key + ':' + sha
+            if cid in known: continue
+            msg = c.get('commit',{}).get('message','').splitlines()[0]
+            author = c.get('commit',{}).get('author') or {}
+            dt = author.get('date') or c.get('commit',{}).get('committer',{}).get('date') or datetime.now(timezone.utc).isoformat()
+            item = {'id':cid,'repo':repo,'branch':branch,'sha':sha,'message':msg,'author':author.get('name') or 'unknown','date':dt,'url':c.get('html_url')}
+            new_items.append(item); known.add(cid)
+    except urllib.error.HTTPError as e:
+        if e.code == 304: continue
+        print(f'ERROR {key}: HTTP {e.code} {e.reason}')
+        if e.code in (403,429): time.sleep(60)
+    except Exception as e:
+        print(f'ERROR {key}: {e}')
+    time.sleep(1.5)
+
+state['items'] = sorted(new_items + state['items'], key=lambda x:x['date'], reverse=True)[:500]
+STATE.parent.mkdir(parents=True, exist_ok=True)
+STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
+PUBLIC.mkdir(parents=True,exist_ok=True)
+items=state['items']
+now=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+atom_entries=[]; rss_items=[]
+for x in items:
+    title=escape(f"[{x['repo']}:{x['branch']}] {x['message']}")
+    url=escape(x['url']); date=escape(x['date']); ident=escape(x['id']); author=escape(x['author'])
+    atom_entries.append(f'<entry><id>tag:github.com,{date[:10]}:{ident}</id><title>{title}</title><link href="{url}"/><updated>{date}</updated><author><name>{author}</name></author><content type="text">{escape(x["sha"][:12])}</content></entry>')
+    rss_items.append(f'<item><title>{title}</title><link>{url}</link><guid isPermaLink="false">{ident}</guid><pubDate>{date}</pubDate><description>{escape(x["sha"][:12])}</description></item>')
+(PUBLIC/'atom.xml').write_text('<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title>GitHub Commit Monitor</title><id>urn:github-commit-monitor</id><updated>'+now+'</updated><link href="atom.xml" rel="self"/>'+''.join(atom_entries)+'</feed>',encoding='utf-8')
+(PUBLIC/'rss.xml').write_text('<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>GitHub Commit Monitor</title><link>https://github.com/</link><description>Monitored commits</description><lastBuildDate>'+now+'</lastBuildDate>'+''.join(rss_items)+'</channel></rss>',encoding='utf-8')
+print(f'Completed: {len(new_items)} new commits; {len(items)} feed entries retained.')
