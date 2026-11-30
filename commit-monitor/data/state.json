@@ -1,0 +1,160 @@
+{
+  "targets": {
+    "aria2/aria2@master": {
+      "etag": "W/\"75d4a28034816ecd3e2f030efc26e30dffe45edc5190a2d530182d77b7c81903\"",
+      "last_sha": "9e7273583f83e881e3ec067b523ba88724088d2f"
+    },
+    "P3TERX/aria2.conf@master": {
+      "etag": "W/\"95392c2ab80ee8fb9a88d6d0fac313231cdd44991999be0b72f2129c5d611cc4\"",
+      "last_sha": "02b9d95ea155e66f7e3c4340cd22717f8bc7401c"
+    },
+    "DustinWin/clash_singbox-tools@main": {
+      "etag": "W/\"3ed0e6c8217eab0c25204d6d9866e0d5dda9295007f9e9d89e4a447964409fbb\"",
+      "last_sha": "9f80e9987ef99faf295d007b2761c7c007a5924b"
+    },
+    "MetaCubeX/subconverter@master": {
+      "etag": "W/\"5f2469371cd87be1d82abc3f5ed8a12a6ef582203e8d777777bb5ff5a5a31060\"",
+      "last_sha": "36573b35baf754afc1ca2b7989ee0f59188ccf76"
+    },
+    "ACL4SSR/ACL4SSR@master": {
+      "etag": "W/\"d6334bfc07546d06861bca8aa05491e58bbe429a3e180f21739cb71368b4ce14\"",
+      "last_sha": "079be51298965266e62a319d2f5770622314fc10"
+    },
+    "haishanh/yacd@master": {
+      "etag": "W/\"4d743bdd00c82a9a52d1079bd25cb47b487ea5a8b03bb1ff6ae1ca74a56a87cd\"",
+      "last_sha": "d37a1ffa992d45560fcdfb008a2a6a5b76062654"
+    },
+    "haishanh/yacd@gh-pages": {
+      "etag": "W/\"7adb7afd60aab88c86687277d5e263aef52294016cfa3cbe03f56b2d96bfcff3\"",
+      "last_sha": "09eb9389a7109eafd35118cbf7c2ac0860190b01"
+    },
+    "MetaCubeX/Yacd-meta@gh-pages": {
+      "etag": "W/\"c13adabfb63e4fa5a5f251b713fa7fcf824d2418077898ee2c88b15650989447\"",
+      "last_sha": "255466981cc24030151d27abb395b2b8e0ec7cc1"
+    },
+    "bulianglin/demo@main": {
+      "etag": "W/\"c706371b3726dd38867ef70fb68da651a9acc77baec0363efda92961f234b04a\"",
+      "last_sha": "afc6762ebd2b80affa88346711df8fd8932ad256"
+    },
+    "iwxf/free-v2ray@master": {
+      "etag": "W/\"af9248c78f764ef55bf172f987aa8b3a87a4b507f4d0a4ac2b2e1f0a95315681\"",
+      "last_sha": "f11c3f51560ca8c69787d175d36d03f32856a239"
+    },
+    "rockdaboot/wget2@master": {
+      "etag": "W/\"5d450eab090908d1d66826abc0caec331719f2d4fc37f2d75592e401de3380bd\"",
+      "last_sha": "43fecef1faff0878f3d8bd1419f7fd111cd1ae10"
+    }
+  },
+  "items": [
+    {
+      "id": "DustinWin/clash_singbox-tools@main:9f80e9987ef99faf295d007b2761c7c007a5924b",
+      "repo": "DustinWin/clash_singbox-tools",
+      "branch": "main",
+      "sha": "9f80e9987ef99faf295d007b2761c7c007a5924b",
+      "message": "同步 zashboard 在线版下线策略",
+      "author": "DustinWin",
+      "date": "2026-11-29T07:00:24Z",
+      "url": "https://github.com/DustinWin/proxy-tools/commit/9f80e9987ef99faf295d007b2761c7c007a5924b"
+    },
+    {
+      "id": "ACL4SSR/ACL4SSR@master:079be51298965266e62a319d2f5770622314fc10",
+      "repo": "ACL4SSR/ACL4SSR",
+      "branch": "master",
+      "sha": "079be51298965266e62a319d2f5770622314fc10",
+      "message": "[AutoUpdate] Update GFWList rules and mrs files - 2026-11-29T04:59:41Z",
+      "author": "BROBIRD",
+      "date": "2026-11-29T04:59:42Z",
+      "url": "https://github.com/ACL4SSR/ACL4SSR/commit/079be51298965266e62a319d2f5770622314fc10"
+    },
+    {
+      "id": "MetaCubeX/Yacd-meta@gh-pages:255466981cc24030151d27abb395b2b8e0ec7cc1",
+      "repo": "MetaCubeX/Yacd-meta",
+      "branch": "gh-pages",
+      "sha": "255466981cc24030151d27abb395b2b8e0ec7cc1",
+      "message": "Deploy to GitHub pages",
+      "author": "github-actions[bot]",
+      "date": "2026-11-25T11:41:37Z",
+      "url": "https://github.com/MetaCubeX/Yacd-meta/commit/255466981cc24030151d27abb395b2b8e0ec7cc1"
+    },
+    {
+      "id": "rockdaboot/wget2@master:43fecef1faff0878f3d8bd1419f7fd111cd1ae10",
+      "repo": "rockdaboot/wget2",
+      "branch": "master",
+      "sha": "43fecef1faff0878f3d8bd1419f7fd111cd1ae10",
+      "message": "Unset NO_PROXY env var in proxy tests",
+      "author": "Tim Rühsen",
+      "date": "2026-11-05T20:04:17Z",
+      "url": "https://github.com/rockdaboot/wget2/commit/43fecef1faff0878f3d8bd1419f7fd111cd1ae10"
+    },
+    {
+      "id": "aria2/aria2@master:9e7273583f83e881e3ec067b523ba88724088d2f",
+      "repo": "aria2/aria2",
+      "branch": "master",
+      "sha": "9e7273583f83e881e3ec067b523ba88724088d2f",
+      "message": "Merge pull request #2364 from aria2/dependabot/github_actions/actions/checkout-7",
+      "author": "Tatsuhiro Tsujikawa",
+      "date": "2026-06-25T14:49:27Z",
+      "url": "https://github.com/aria2/aria2/commit/9e7273583f83e881e3ec067b523ba88724088d2f"
+    },
+    {
+      "id": "bulianglin/demo@main:afc6762ebd2b80affa88346711df8fd8932ad256",
+      "repo": "bulianglin/demo",
+      "branch": "main",
+      "sha": "afc6762ebd2b80affa88346711df8fd8932ad256",
+      "message": "Rename s-ui-install to s-ui-install.sh",
+      "author": "bulianglin",
+      "date": "2026-05-10T06:21:11Z",
+      "url": "https://github.com/bulianglin/demo/commit/afc6762ebd2b80affa88346711df8fd8932ad256"
+    },
+    {
+      "id": "MetaCubeX/subconverter@master:36573b35baf754afc1ca2b7989ee0f59188ccf76",
+      "repo": "MetaCubeX/subconverter",
+      "branch": "master",
+      "sha": "36573b35baf754afc1ca2b7989ee0f59188ccf76",
+      "message": "Merge pull request #44 from balthild/bugfix/tuic-sni",
+      "author": "riolurs",
+      "date": "2026-02-09T10:21:37Z",
+      "url": "https://github.com/MetaCubeX/subconverter/commit/36573b35baf754afc1ca2b7989ee0f59188ccf76"
+    },
+    {
+      "id": "iwxf/free-v2ray@master:f11c3f51560ca8c69787d175d36d03f32856a239",
+      "repo": "iwxf/free-v2ray",
+      "branch": "master",
+      "sha": "f11c3f51560ca8c69787d175d36d03f32856a239",
+      "message": "Update index.html",
+      "author": "WXF",
+      "date": "2025-07-31T11:27:44Z",
+      "url": "https://github.com/iwxf/free-v2ray/commit/f11c3f51560ca8c69787d175d36d03f32856a239"
+    },
+    {
+      "id": "P3TERX/aria2.conf@master:02b9d95ea155e66f7e3c4340cd22717f8bc7401c",
+      "repo": "P3TERX/aria2.conf",
+      "branch": "master",
+      "sha": "02b9d95ea155e66f7e3c4340cd22717f8bc7401c",
+      "message": "Update aria2.conf (#90)",
+      "author": "Lix Zhou",
+      "date": "2024-02-28T04:23:16Z",
+      "url": "https://github.com/P3TERX/aria2.conf/commit/02b9d95ea155e66f7e3c4340cd22717f8bc7401c"
+    },
+    {
+      "id": "haishanh/yacd@gh-pages:09eb9389a7109eafd35118cbf7c2ac0860190b01",
+      "repo": "haishanh/yacd",
+      "branch": "gh-pages",
+      "sha": "09eb9389a7109eafd35118cbf7c2ac0860190b01",
+      "message": "Push to gh-pages",
+      "author": "haishanh",
+      "date": "2023-10-30T03:02:38Z",
+      "url": "https://github.com/haishanh/yacd/commit/09eb9389a7109eafd35118cbf7c2ac0860190b01"
+    },
+    {
+      "id": "haishanh/yacd@master:d37a1ffa992d45560fcdfb008a2a6a5b76062654",
+      "repo": "haishanh/yacd",
+      "branch": "master",
+      "sha": "d37a1ffa992d45560fcdfb008a2a6a5b76062654",
+      "message": "fix: stash tvos compatibility (#798)",
+      "author": "Yu Che",
+      "date": "2023-10-13T10:49:27Z",
+      "url": "https://github.com/haishanh/yacd/commit/d37a1ffa992d45560fcdfb008a2a6a5b76062654"
+    }
+  ]
+}
