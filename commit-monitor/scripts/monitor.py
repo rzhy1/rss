@@ -50,7 +50,9 @@ for target in repos:
         print(f'ERROR {key}: {e}')
     time.sleep(1.5)
 
-state['items'] = sorted(new_items + state['items'], key=lambda x:x['date'], reverse=True)[:500]
+# Retain monitored targets' data only and preserve recent history.
+active_keys = {target['repo'] + '@' + target['branch'] for target in repos}
+state['items'] = sorted([x for x in new_items + state['items'] if x['repo']+'@'+x['branch'] in active_keys], key=lambda x:x['date'], reverse=True)[:500]
 STATE.parent.mkdir(parents=True, exist_ok=True)
 STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
 PUBLIC.mkdir(parents=True,exist_ok=True)
@@ -61,7 +63,7 @@ def atom_feed(title, feed_id, filename, entries):
     return '<?xml version="1.0" encoding="utf-8"?>' + '<feed xmlns="http://www.w3.org/2005/Atom"><title>'+escape(title)+'</title><id>'+escape(feed_id)+'</id><updated>'+now+'</updated><link href="'+escape(filename)+'" rel="self"/>'+''.join(entries)+'</feed>'
 
 def entry_for(x):
-    title=escape(f"[{x['repo']}:{x['branch']}] {x['message']}")
+    title=escape(x['message'])
     url=escape(x['url']); date=escape(x['date']); ident=escape(x['id']); author=escape(x['author'])
     return f'<entry><id>tag:github.com,{date[:10]}:{ident}</id><title>{title}</title><link href="{url}"/><updated>{date}</updated><author><name>{author}</name></author><content type="text">{escape(x["sha"][:12])}</content></entry>'
 
@@ -69,7 +71,7 @@ all_entries=[entry_for(x) for x in items]
 (PUBLIC/'atom.xml').write_text(atom_feed('GitHub Commit Monitor','urn:github-commit-monitor','atom.xml',all_entries),encoding='utf-8')
 rss_items=[]
 for x in items:
-    title=escape(f"[{x['repo']}:{x['branch']}] {x['message']}")
+    title=escape(x['message'])
     url=escape(x['url']); date=escape(x['date']); ident=escape(x['id'])
     rss_items.append(f'<item><title>{title}</title><link>{url}</link><guid isPermaLink="false">{ident}</guid><pubDate>{date}</pubDate><description>{escape(x["sha"][:12])}</description></item>')
 (PUBLIC/'rss.xml').write_text('<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>GitHub Commit Monitor</title><link>https://github.com/</link><description>Monitored commits</description><lastBuildDate>'+now+'</lastBuildDate>'+''.join(rss_items)+'</channel></rss>',encoding='utf-8')
