@@ -1,0 +1,13 @@
+[
+  {"repo":"aria2/aria2","branch":"master"},
+  {"repo":"P3TERX/aria2.conf","branch":"master"},
+  {"repo":"DustinWin/clash_singbox-tools","branch":"main"},
+  {"repo":"MetaCubeX/subconverter","branch":"master"},
+  {"repo":"ACL4SSR/ACL4SSR","branch":"master"},
+  {"repo":"haishanh/yacd","branch":"master"},
+  {"repo":"haishanh/yacd","branch":"gh-pages"},
+  {"repo":"MetaCubeX/Yacd-meta","branch":"gh-pages"},
+  {"repo":"bulianglin/demo","branch":"main"},
+  {"repo":"iwxf/free-v2ray","branch":"master"},
+  {"repo":"rockdaboot/wget2","branch":"master"}
+]
