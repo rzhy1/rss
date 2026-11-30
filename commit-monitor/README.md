@@ -4,13 +4,13 @@
 
 ## Targets
 
-配置文件：`config/repos.json`，共 11 个监控目标（10 个仓库、11 个分支）。
+配置文件：`config/repos.json`，共 10 个监控目标（9 个仓库、10 个分支）。
 
 ## Setup
 
 监控项目位于 `rzhy1/rss` 仓库的 `commit-monitor/` 子目录，不会覆盖原文件或接管现有 Pages。
 
-1. 在 Actions 手动运行 `Monitor GitHub commits` 一次，之后每 10 分钟自动运行。
+1. 在 Actions 手动运行 `Monitor GitHub commits` 一次，之后每小时自动运行。
 2. 成功运行后，以下每个链接均可单独订阅。
 3. 若 workflow 没有写权限，请在 Settings → Actions → General 中允许写入 repository contents。
 
@@ -25,7 +25,6 @@
 - [haishanh/yacd (gh-pages)](https://raw.githubusercontent.com/rzhy1/rss/main/commit-monitor/public/haishanh-yacd-gh-pages.atom.xml)
 - [MetaCubeX/Yacd-meta (gh-pages)](https://raw.githubusercontent.com/rzhy1/rss/main/commit-monitor/public/MetaCubeX-Yacd-meta-gh-pages.atom.xml)
 - [bulianglin/demo (main)](https://raw.githubusercontent.com/rzhy1/rss/main/commit-monitor/public/bulianglin-demo-main.atom.xml)
-- [iwxf/free-v2ray (master)](https://raw.githubusercontent.com/rzhy1/rss/main/commit-monitor/public/iwxf-free-v2ray-master.atom.xml)
 - [rockdaboot/wget2 (master)](https://raw.githubusercontent.com/rzhy1/rss/main/commit-monitor/public/rockdaboot-wget2-master.atom.xml)
 
 ## 汇总订阅
