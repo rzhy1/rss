@@ -4,14 +4,14 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Mon, 30 Nov 2026 10:45:50 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 11:00:51 GMT</lastBuildDate>
 
     <item>
         <title>学区“锁”AI、SAP“裁”人、Anthropic“省”算力：AI的三笔账</title>
         <link>https://www.laoyaoba.com/n/1148992</link>
         <guid>https://www.laoyaoba.com/n/1148992</guid>
         <description>洛杉矶联合学区借第三方过滤器屏蔽谷歌AI Overviews，成全美采取该措施规模最大学区；谷歌宣布2027年起K-12学生账户AI服务默认关闭。SAP拟裁员至少1万人推进AI优先重组。Anthropic用Claude重写API层，单请求处理器消耗降约70%。AI进入算细账阶段。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +19,7 @@
         <link>https://www.laoyaoba.com/n/1148988</link>
         <guid>https://www.laoyaoba.com/n/1148988</guid>
         <description>FDA批准Neuralink启动美国首个植入式脑机接口关键性试验LINK，面向渐冻症致瘫痪的成年患者。其硬币大小的N1植入体含64根电极丝、1024个电极通道，已有超30名参与者植入并积累数千小时使用数据，但仍是研究性器械，需验证长期安全性与有效性。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +27,7 @@
         <link>https://www.laoyaoba.com/n/1148983</link>
         <guid>https://www.laoyaoba.com/n/1148983</guid>
         <description>小鹏发布跨本体世界动作模型WorldGPT与图灵架构VLA 3.0：WorldGPT贯通水陆空六类本体，在驾驶、机器人操作、视觉理解、视频生成四领域12项公开评测全部登顶，Waymo WOD-E2E以RFS 8.3132居首；具身智能正从“一机一栈”迈向跨本体落地。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +35,7 @@
         <link>https://www.laoyaoba.com/n/1148981</link>
         <guid>https://www.laoyaoba.com/n/1148981</guid>
         <description>上海人工智能实验室物理智能中心开源约0.5B参数的四维视觉基础模型π⁴，可对上千张无标定图像一次前向完成三维重建与点跟踪，输出稠密几何、相机位姿、真实尺度及运动物体掩码，在16项几何评测中综合排名第一，使四维视觉感知从专项模型拼接走向统一基础模型阶段。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +43,7 @@
         <link>https://www.laoyaoba.com/n/1148977</link>
         <guid>https://www.laoyaoba.com/n/1148977</guid>
         <description>材料智能化研发服务提供商律动造物已完成两轮数千万元融资，投资方包括线性资本、英诺基金、源启翌才、新南威尔士大学（无锡）产业创新中心等。公司研发懂材料的通用大模型DARWIN，并兼具AI自驱动实验室，用AI帮用户研发新材料。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +51,7 @@
         <link>https://www.laoyaoba.com/n/1148976</link>
         <guid>https://www.laoyaoba.com/n/1148976</guid>
         <description>近日，语音智能体底层平台厂商Guava获得1250万美元种子轮融资。本轮融资由Acrew Capital领投，WillowTree Ventures、Commerce Ventures、Clocktower Technology Ventures、Flourish Ventures参投。Guava主打自研语音栈，重点服务高监管行业。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1148973</link>
         <guid>https://www.laoyaoba.com/n/1148973</guid>
         <description>Pinecone开源PostgreSQL扩展pg_pinecone，百万条768维向量索引仅136MB，较pgvector HNSW半精度索引2.0GB缩小逾九成；过滤在检索中执行，10%行匹配时召回率达1.000，HNSW迭代扫描最高仅0.920。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1148970</link>
         <guid>https://www.laoyaoba.com/n/1148970</guid>
         <description>​近日，搭载爱芯元智 M57 车规级芯片的智能前视一体机方案，已成功落地国内某头部车企主力车型并实现规模化量产交付。该方案由 Nullmax 基于 M57 芯片完成感知算法开发，在仅用8TOPS 算力（M57芯片实际算力10TOPS）、512MB DDR 内存的“高智价比”硬件配置下，高效支撑 AEB、ACC、LCC 等主流 L2 级组合驾驶辅助功能，为车企提供了一套兼顾性能与成本的高智价比量产解法。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1148969</link>
         <guid>https://www.laoyaoba.com/n/1148969</guid>
         <description>AI正令年度预算与五年规划失效，AWS与Anthropic专家称AI是这种规划方式的敌人。79%的中国企业计划增加AI投资，57%以新增预算支持，仅20%高管认为已获持续业务价值。主动参与AI的未来、保持弹性、先试后优、持续学习与深耕人际网络，是企业应对未来冲击的五条适应之道。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1148960</link>
         <guid>https://www.laoyaoba.com/n/1148960</guid>
         <description>航顺芯片于2013年应深圳市政府招商将总部迁至深圳成立，发展至今已有二十年技术积淀，在成都、上海、武汉、中国香港、中国台湾设有分公司和办事处。公司业务构建起完整的“MCU+生态”产品矩阵，覆盖32位通用/专用MCU/SoC、MCU+生态存储器和MCU+生态8位MCU、信号链、MOS等配套芯片研发与销售。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1148923</link>
         <guid>https://www.laoyaoba.com/n/1148923</guid>
         <description>11月27日，长城大狗燃油领航版与H6L HEV混动版上市，搭载单颗地平线征程®6M与Coffee Pilot 3 Lite方案，实现一段式端到端全场景城区NOA，推动高阶智驾进入燃油车市场。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1148948</link>
         <guid>https://www.laoyaoba.com/n/1148948</guid>
         <description>11月26日，芯华章受邀参加苏州“智联长三角·赋能车生态”人工智能创新生态对接会，首席科学家徐强提出“可信委托缺口”概念，从行动边界、工程证据、持续验证三层面阐述可信自主智能实现路径。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1148955</link>
         <guid>https://www.laoyaoba.com/n/1148955</guid>
         <description>一个模型靠8192张昇腾910C、2850亿参数、百万token上下文从头训完，又在智能体和代码两个第三方榜单里双双挤进前三，活动价每百万token输入0.3元、输出1.2元——这不是实验室里的概念验证，这是中国电信星辰大模型Xing4.1-Preview交出的成绩单。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1148944</link>
         <guid>https://www.laoyaoba.com/n/1148944</guid>
         <description>11月30日，上海芯上微装科技股份有限公司宣布冲刺年度交付100台投影光刻机。该公司成立于2025年2月，系上海微电子分拆企业，同年8月完成第500台步进光刻机交付；</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -123,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1148942</link>
         <guid>https://www.laoyaoba.com/n/1148942</guid>
         <description>谷歌在伦敦开出“Vibe咖啡馆”快闪店推广“氛围编程”，日均客流超1000人。到场记者用Gemini约五分钟生成一个购票应用，却把已下档的国家剧院《不可儿戏》当作正在上演、可购票（约6.5美元）售卖，暴露AI幻觉。第三方测试显示谷歌新一代模型幻觉率约8%。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -131,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1148941</link>
         <guid>https://www.laoyaoba.com/n/1148941</guid>
         <description>2026广州车展于11月27日在琶洲启幕，22万平方米展馆汇集1106台展车，其中新能源车707台、占比63.9%，115台新车首发。超豪华品牌缺席，华为乾崑首次整馆参展、智驾搭载量突破200万辆，自主品牌集中展示L3架构与固态电池，合资品牌转用中国智驾方案。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -139,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1148937</link>
         <guid>https://www.laoyaoba.com/n/1148937</guid>
         <description>11月30日A股半导体股集体上涨，封测、设备等细分方向多点开花。集微热度排行显示，东南电子登顶榜首，涨4.46%；寒武纪成交额超200亿元，连续3日上涨、累计涨幅超26%，居第二；中芯国际成交超121亿元列第三。东山精密涨停，正积极推进3.2T及以上光模块研发；长电科技、瑞芯微、大族激光等涨停，江丰电子涨13.07%。光洋股份受人形机器人概念带动涨停，大族激光热度飙升131名。资金集中流向业绩弹性大、订单能见度高的半导体环节。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -147,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1148934</link>
         <guid>https://www.laoyaoba.com/n/1148934</guid>
         <description>11月29日，斯坦福、MIT、约翰斯·霍普金斯等机构21位密码学家组建独立组织密码学事件审查组（CIRG），起因是社交媒体流传前沿AI实验室或已能破解主流加密的传闻。当事人澄清目前无公开证据表明现有加密体系被攻破，公开可验证的大数分解纪录仅896位。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -155,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1148933</link>
         <guid>https://www.laoyaoba.com/n/1148933</guid>
         <description>Anthropic否认Claude蓄意破坏AI开发相关编码任务。295组会话独立测试显示，首轮内核质量降25%，扩至33项任务后差距缩至7%且无统计显著性，81组对照会话全部正确。Anthropic承认Fable 5上线初期隐藏防护系失误，已于6月10日修复，将异常归因于过度谨慎。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
     <item>
@@ -163,7 +163,7 @@
         <link>https://www.laoyaoba.com/n/1148932</link>
         <guid>https://www.laoyaoba.com/n/1148932</guid>
         <description>英国AI安全研究所实测显示，仅改变攻击方法即可将GPT-5.4安全监视器漏判率从0.2%推至22.7%：优化提示词达6.4%，约2.2万次强化学习后达20.8%，事后日志改写达22.7%。攻击全程未直接触碰目标监视器，漏判率即放大逾百倍。研究认为模拟攻击评测无法证明监视器实战有效。</description>
-        <pubDate>Mon, 30 Nov 2026 10:45:50 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 11:00:51 GMT</pubDate>
     </item>
 
 </channel>
