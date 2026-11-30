@@ -4,14 +4,46 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Mon, 30 Nov 2026 09:31:02 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 09:45:49 GMT</lastBuildDate>
+
+    <item>
+        <title>【上市企业热度观测日志】11月30日：半导体板块集体上涨，寒武纪成交额超200亿元，东山精密积极推进3.2T及以上光模块研发</title>
+        <link>https://www.laoyaoba.com/n/1148937</link>
+        <guid>https://www.laoyaoba.com/n/1148937</guid>
+        <description>11月30日A股半导体股集体上涨，封测、设备等细分方向多点开花。集微热度排行显示，东南电子登顶榜首，涨4.46%；寒武纪成交额超200亿元，连续3日上涨、累计涨幅超26%，居第二；中芯国际成交超121亿元列第三。东山精密涨停，正积极推进3.2T及以上光模块研发；长电科技、瑞芯微、大族激光等涨停，江丰电子涨13.07%。光洋股份受人形机器人概念带动涨停，大族激光热度飙升131名。资金集中流向业绩弹性大、订单能见度高的半导体环节。</description>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>密码学界组建新机构回应AI破解加密传闻升温：21位顶尖学者成立CIRG，攻防天平正在被AI改写</title>
+        <link>https://www.laoyaoba.com/n/1148934</link>
+        <guid>https://www.laoyaoba.com/n/1148934</guid>
+        <description>11月29日，斯坦福、MIT、约翰斯·霍普金斯等机构21位密码学家组建独立组织密码学事件审查组（CIRG），起因是社交媒体流传前沿AI实验室或已能破解主流加密的传闻。当事人澄清目前无公开证据表明现有加密体系被攻破，公开可验证的大数分解纪录仅896位。</description>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Anthropic否认Claude蓄意破坏AI编程：295组实测未现破坏证据，智能体“好不好管”成新考题</title>
+        <link>https://www.laoyaoba.com/n/1148933</link>
+        <guid>https://www.laoyaoba.com/n/1148933</guid>
+        <description>Anthropic否认Claude蓄意破坏AI开发相关编码任务。295组会话独立测试显示，首轮内核质量降25%，扩至33项任务后差距缩至7%且无统计显著性，81组对照会话全部正确。Anthropic承认Fable 5上线初期隐藏防护系失误，已于6月10日修复，将异常归因于过度谨慎。</description>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>0.2%到22.7%：优化攻击实测击穿GPT-5.4安全监视器，“模拟攻击安检”的可信度需要重新定价</title>
+        <link>https://www.laoyaoba.com/n/1148932</link>
+        <guid>https://www.laoyaoba.com/n/1148932</guid>
+        <description>英国AI安全研究所实测显示，仅改变攻击方法即可将GPT-5.4安全监视器漏判率从0.2%推至22.7%：优化提示词达6.4%，约2.2万次强化学习后达20.8%，事后日志改写达22.7%。攻击全程未直接触碰目标监视器，漏判率即放大逾百倍。研究认为模拟攻击评测无法证明监视器实战有效。</description>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
+    </item>
 
     <item>
         <title>精“胶”细作，稳“芯”致远：CollTech 胶粘材料守护 BMS 高可靠运行</title>
         <link>https://www.laoyaoba.com/n/1148922</link>
         <guid>https://www.laoyaoba.com/n/1148922</guid>
         <description>新能源汽车与储能快速发展，BMS面临散热与环境耐久双重挑战。德聚（CollTech）针对导热界面、电路板绝缘防护、灌封密封三类需求，推出多款无溶剂胶粘材料方案。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +51,15 @@
         <link>https://www.laoyaoba.com/n/1148917</link>
         <guid>https://www.laoyaoba.com/n/1148917</guid>
         <description>耶鲁大学所藏两百余年匿名速写本被AI破解：历史学家汉弗莱斯将数字化页面输入GPT-6.2 Astra，22分01秒后模型指认作者为1808年在加拿大服役的英国军官沙博子爵，后经其日记笔迹与路线证据验证属实，并意外发现约162页未知史料。汉弗莱斯称之为历史学的“数学时刻”，预计2027年春夏历史学家将感到不安。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>深化“3+AI”战略，思特威把AI算力从数据中心“搬”向物理世界</title>
+        <link>https://www.laoyaoba.com/n/1148912</link>
+        <guid>https://www.laoyaoba.com/n/1148912</guid>
+        <description>11月25日，思特威全资子公司威云创达在上海发布威云™1000Pro、1000Ultra双系列AI训推一体机、威云™Station物理AI智能体工作站及“织影”AI影视创作工具，补上“3+AI”战略中本地智能计算的关键一环。公司以自研WAAG™异构AI-ASIC集群互联架构“拿掉CPU和DDR”，切入端侧与云端之间的边缘算力地带。成立仅数月，威云创达营收已达5000余万元，未来将沿“本地硬件底座—软件生态—分布式空间网络”三步渗透策略，深耕物理AI长期市场。</description>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1148909</link>
         <guid>https://www.laoyaoba.com/n/1148909</guid>
         <description>谷歌11月11日宣布Gemini应用登陆苹果CarPlay，面向全球iOS版用户逐步推送，覆盖Gemini Live全部支持语言。继ChatGPT、Claude、Grok之后补齐最后一块拼图。功能只对话不控车，Workspace简报是核心卖点。iOS 27放开AI引擎自选。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1148905</link>
         <guid>https://www.laoyaoba.com/n/1148905</guid>
         <description>Engadget报道，Plaud One与安克Soundcore Liberty 5 Pro Max将录音、转写、纪要链路集成于耳机与充电盒，AI录音耳机竞争正从拼硬件转向拼订阅。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1148902</link>
         <guid>https://www.laoyaoba.com/n/1148902</guid>
         <description>11月29日，第八届“中国造隐形冠军”长青恳谈会暨中外管理创办35周年庆典在北京西城隆重举行。本届大会以“2027.‘AI-战新时代’下的中国制造新空间”为主题，汇聚制造业优秀企业、行业专家及各界精英，共同探讨中国制造业高质量发展的新机遇与新方向。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1148901</link>
         <guid>https://www.laoyaoba.com/n/1148901</guid>
         <description>“AI教母”李飞飞改口称战争必将用AI，与2018年“违背原则”立场形成对照；AMD完成82亿美元收购World Labs，李飞飞出任首席科学家。这折射军事AI从禁区走向公开部署的行业拐点。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1148899</link>
         <guid>https://www.laoyaoba.com/n/1148899</guid>
         <description>印度AI编程创企Rocket宣布12月31日停止运营。这家曾对标Lovable与Replit的公司累计股权融资2520万美元，原拟以约5亿美元估值再融4000万至5000万美元，因CEO突发重疾、投资人撤出而告吹。收入数据争议未消，氛围编程创业公司的窗口期正在快速关闭。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1148893</link>
         <guid>https://www.laoyaoba.com/n/1148893</guid>
         <description>从华为麒麟芯片到二次创业，王孝斌带着二十五年大芯片经验创办智辰半导体，主攻端侧与边缘侧AI推理芯片。本文梳理其四条决策心法：在巨头犹豫的窗口下注、先找真需求、站在主流产业链肩上、领先半步。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1148885</link>
         <guid>https://www.laoyaoba.com/n/1148885</guid>
         <description>纽约近三十岁对冲基金经理化名凯尔，用AI优化Hinge照片，约会时借Granola偷录对话交Claude分析，今年10月遭Hinge封号并波及Tinder和The League。录音在纽约合法，加州等约11个州则违法。TechCrunch认为封禁或非仅因AI。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1148884</link>
         <guid>https://www.laoyaoba.com/n/1148884</guid>
         <description>2026年10月，莱卡工作室定格动画《荒野丛林》登陆北美约2900家影院，截至11月底全球票房约8000万美元。影片动用233个木偶、142030张可换面部，历经约16年开发，制作成本约1亿美元。导演奈特称之为对抗AI制片流程的“安静的反抗”。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1148712</link>
         <guid>https://www.laoyaoba.com/n/1148712</guid>
         <description>浙江芯晖装备技术有限公司作为集半导体专用设备研发、生产、销售为一体的高新技术企业，自2018年4月成立以来，逐步构建起覆盖晶体生长、薄膜沉积、研磨减薄、抛光微处、光学量测、化学量测和芯片测试七大领域的多赛道协同半导体装备平台，研发及生产基地布局覆盖北京、上海、西安、重庆等集成电路产业集聚中心，正成为国产半导体装备与方案领域的重要力量。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1148880</link>
         <guid>https://www.laoyaoba.com/n/1148880</guid>
         <description>美国空军旗舰云平台Cloud One遭黑客入侵，攻击者利用软件漏洞进入控制平面，理论上可查看军机运行状态与备件调拨。入侵范围、黑客身份及数据是否失窃均未确认，平台应用迁移与更新已暂停，网络司令部介入评估。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1148878</link>
         <guid>https://www.laoyaoba.com/n/1148878</guid>
         <description>近日，载物型无人车研发、制造及服务提供商新石器无人车获得漱玉平民战略投资，双方将围绕医药物流多场景推进L4级无人配送车应用，共建医药供应链新链路。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1148871</link>
         <guid>https://www.laoyaoba.com/n/1148871</guid>
         <description>上海盛宇股权投资基金管理有限公司成立于2009年3月，是一家深具产业基金内涵的创业投资机构，当前管理规模逾100亿元人民币，业务覆盖VC、PE、PIPE、M&amp;A等，是市场上为数不多兼具一、二级市场投资能力的投资机构。近三年来，盛宇投资先后斩获江苏省创业投资示范企业及优秀团队、IC风云榜年度最佳投资机构奖、投中榜中国最佳创业投资机构奖、融资中国最佳创投机构奖等多项行业荣誉。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
     <item>
@@ -123,47 +163,7 @@
         <link>https://www.laoyaoba.com/n/1148874</link>
         <guid>https://www.laoyaoba.com/n/1148874</guid>
         <description>2026年11月最后一周，Alphabet旗下谷歌在大西洋两岸接连被叫停数据中心施工——比利时瓦隆大区以规划许可被撤为由现场勒令停工，美国弗吉尼亚州博特托县法院则以违反信息公开法为由废止批准协议、冻结建设。据公开报道显示，两纸停工令均与钱无关，均关乎程序。本文以“许可主权”为分析框架，拆解大西洋两岸AI基建监管的分野及其二三阶效应。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>一尘十方完成数千万元天使轮融资，专注中性原子量子计算研发</title>
-        <link>https://www.laoyaoba.com/n/1148873</link>
-        <guid>https://www.laoyaoba.com/n/1148873</guid>
-        <description>近日，中性原子量子计算研发商一尘十方完成数千万元人民币天使轮融资。本轮融资由元禾原点领投，全球领先风险投资机构与国开科创联合投资，明德资本担任独家财务顾问。公司以里德堡原子与光镊阵列为技术基础，围绕原子操控、量子操作和系统集成开展探索。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>PCB警报再响！明年材料缺口约20%，部分设备交期超30个月</title>
-        <link>https://www.laoyaoba.com/n/1148868</link>
-        <guid>https://www.laoyaoba.com/n/1148868</guid>
-        <description>1.常规材料供应紧张至少持续至2027年上半年，2028年年中之前难有明显缓解。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>鑫享咖啡商标引猜想：别误会，芯片大厂的咖啡是内部专属</title>
-        <link>https://www.laoyaoba.com/n/1148866</link>
-        <guid>https://www.laoyaoba.com/n/1148866</guid>
-        <description>长鑫科技注册“鑫享咖啡”商标引发跨界开店猜想。长鑫招聘公众号澄清：鑫享咖啡去年6月开业，仅在园区内供应，注册商标只出于合规保护。园区咖啡承载工程师文化与产业交流。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>看对方向，赌错杠杆：Situational Awareness创纪录回撤全拆解</title>
-        <link>https://www.laoyaoba.com/n/1148864</link>
-        <guid>https://www.laoyaoba.com/n/1148864</guid>
-        <description>AI对冲基金Situational Awareness 2026年上半年费后回报439%、规模一度达400亿至450亿美元，7月因约4倍杠杆、持仓高度集中与挤兑单月净值下跌67%，估算损失约300亿美元，规模缩至约100亿美元，创对冲基金史上最大回撤。其AI方向判断基本正确，败在杠杆与流动性结构。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>总投资达3亿元！元泰丰特种光源研发生产基地在珠海动工建设</title>
-        <link>https://www.laoyaoba.com/n/1148863</link>
-        <guid>https://www.laoyaoba.com/n/1148863</guid>
-        <description>珠海元泰丰光电珠海厂区项目近日在珠海高新区金鼎片区动工，总投资3亿元，将建设特种光源研发生产基地。该项目于今年10月完成规划批前公示，11月初全面开建。元泰丰成立于2008年，核心产品涵盖半导体光刻机汞灯、球型短弧汞氙灯、准分子杀菌灯等。</description>
-        <pubDate>Mon, 30 Nov 2026 09:31:02 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:45:49 GMT</pubDate>
     </item>
 
 </channel>
