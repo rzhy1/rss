@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Poll configured public GitHub branches and render RSS/Atom feeds."""
-import json, os, time, urllib.request, urllib.error, urllib.parse, hashlib
+"""Poll configured public GitHub branches and render aggregate and per-target feeds."""
+import json, os, time, urllib.request, urllib.error, urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -33,8 +33,7 @@ for target in repos:
             payload = json.loads(resp.read().decode('utf-8'))
             etag = resp.headers.get('ETag')
         state['targets'][key] = {'etag':etag, 'last_sha': payload[0]['sha'] if payload else old.get('last_sha')}
-        if first_seen:
-            payload = payload[:1]
+        if first_seen: payload = payload[:1]
         for c in payload:
             sha = c['sha']; cid = key + ':' + sha
             if cid in known: continue
@@ -57,12 +56,29 @@ STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
 PUBLIC.mkdir(parents=True,exist_ok=True)
 items=state['items']
 now=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-atom_entries=[]; rss_items=[]
-for x in items:
+
+def atom_feed(title, feed_id, filename, entries):
+    return '<?xml version="1.0" encoding="utf-8"?>' + '<feed xmlns="http://www.w3.org/2005/Atom"><title>'+escape(title)+'</title><id>'+escape(feed_id)+'</id><updated>'+now+'</updated><link href="'+escape(filename)+'" rel="self"/>'+''.join(entries)+'</feed>'
+
+def entry_for(x):
     title=escape(f"[{x['repo']}:{x['branch']}] {x['message']}")
     url=escape(x['url']); date=escape(x['date']); ident=escape(x['id']); author=escape(x['author'])
-    atom_entries.append(f'<entry><id>tag:github.com,{date[:10]}:{ident}</id><title>{title}</title><link href="{url}"/><updated>{date}</updated><author><name>{author}</name></author><content type="text">{escape(x["sha"][:12])}</content></entry>')
+    return f'<entry><id>tag:github.com,{date[:10]}:{ident}</id><title>{title}</title><link href="{url}"/><updated>{date}</updated><author><name>{author}</name></author><content type="text">{escape(x["sha"][:12])}</content></entry>'
+
+all_entries=[entry_for(x) for x in items]
+(PUBLIC/'atom.xml').write_text(atom_feed('GitHub Commit Monitor','urn:github-commit-monitor','atom.xml',all_entries),encoding='utf-8')
+rss_items=[]
+for x in items:
+    title=escape(f"[{x['repo']}:{x['branch']}] {x['message']}")
+    url=escape(x['url']); date=escape(x['date']); ident=escape(x['id'])
     rss_items.append(f'<item><title>{title}</title><link>{url}</link><guid isPermaLink="false">{ident}</guid><pubDate>{date}</pubDate><description>{escape(x["sha"][:12])}</description></item>')
-(PUBLIC/'atom.xml').write_text('<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title>GitHub Commit Monitor</title><id>urn:github-commit-monitor</id><updated>'+now+'</updated><link href="atom.xml" rel="self"/>'+''.join(atom_entries)+'</feed>',encoding='utf-8')
 (PUBLIC/'rss.xml').write_text('<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>GitHub Commit Monitor</title><link>https://github.com/</link><description>Monitored commits</description><lastBuildDate>'+now+'</lastBuildDate>'+''.join(rss_items)+'</channel></rss>',encoding='utf-8')
-print(f'Completed: {len(new_items)} new commits; {len(items)} feed entries retained.')
+
+for target in repos:
+    repo, branch = target['repo'], target['branch']
+    filename = repo.replace('/', '-') + '-' + branch + '.atom.xml'
+    target_items = [x for x in items if x['repo']==repo and x['branch']==branch]
+    entries = [entry_for(x) for x in target_items]
+    feed_id = 'urn:github-commit-monitor:' + repo + ':' + branch
+    (PUBLIC/filename).write_text(atom_feed(repo + ' (' + branch + ')',feed_id,filename,entries),encoding='utf-8')
+print(f'Completed: {len(new_items)} new commits; {len(items)} aggregate entries; {len(repos)} individual Atom feeds.')
