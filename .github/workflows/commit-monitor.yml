@@ -1,7 +1,5 @@
 name: Monitor GitHub commits
 on:
-  schedule:
-    - cron: '7 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
