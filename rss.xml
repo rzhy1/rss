@@ -4,14 +4,54 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Tue, 01 Dec 2026 09:00:52 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 09:15:56 GMT</lastBuildDate>
+
+    <item>
+        <title>遗忘决定下限，攻防检验上限：微软研究院对抗性压力测试揭开AI“假遗忘”的安全假象</title>
+        <link>https://www.laoyaoba.com/n/1149560</link>
+        <guid>https://www.laoyaoba.com/n/1149560</guid>
+        <description>微软研究院与马萨诸塞大学阿默斯特分校的研究显示，六种主流机器遗忘方法在TOFU基准上得分亮眼，微调类方法遗忘质量达0.919至0.999，但在对抗性提示下，目标信息泄露率仍高达72.8%至84.3%，与未执行遗忘模型87.5%的泄露率相近，提示注入攻击平均成功率约86.6%。</description>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Anthropic密码学风波复盘：恐慌不是关于RSA-2048，而是关于AI改写安全博弈的规则</title>
+        <link>https://www.laoyaoba.com/n/1149558</link>
+        <guid>https://www.laoyaoba.com/n/1149558</guid>
+        <description>Anthropic被传AI破解RSA-2048实为误传，其公开四篇格密码论文共逾540页，385个定理经Lean 4验证，由内部Claude研究模型完成。21位密码学家组成CIRG评估：新算法量子操作需求超2^1000次，远不足以危及现行NIST标准，应继续推进后量子迁移。</description>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>苹果携20余家媒体重构Siri AI新闻供给：AI助手竞争从模型参数转向内容授权生态</title>
+        <link>https://www.laoyaoba.com/n/1149556</link>
+        <guid>https://www.laoyaoba.com/n/1149556</guid>
+        <description>11月30日，苹果宣布与美联社、BBC、CNN、《华盛顿邮报》等20余家媒体达成商业合作，将授权报道整合进Siri AI问答体系，回答附信源链接。此举避开版权诉讼风险，为9月上线的Siri AI补齐实时信息短板。AI巨头内容授权布局密集，新闻版权步入价值重估阶段。</description>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>OpenAI向王座反挥拳：81页反诉书拆解苹果的“加州旅馆”战术</title>
+        <link>https://www.laoyaoba.com/n/1149551</link>
+        <guid>https://www.laoyaoba.com/n/1149551</guid>
+        <description>11月27日，OpenAI在加州联邦法院反诉苹果，指控其通过返聘一名曾在OpenAI任职六个月的前员工获取新设备信息与硬件路线图，胁迫供应商、以雇佣政策设“加州旅馆”式陷阱。OpenAI一方共提出12项反诉请求，苹果否认全部指控。原诉案庭审定于2027年7月19日。</description>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>谷歌撤回争议AI训练政策：搜索历史与生成式模型训练解耦，新设置数月内全球铺开</title>
+        <link>https://www.laoyaoba.com/n/1149550</link>
+        <guid>https://www.laoyaoba.com/n/1149550</guid>
+        <description>谷歌11月30日宣布将搜索历史与生成式AI模型训练解耦：用户可继续保存搜索历史，不必同意数据用于模型训练，新设置将在未来数月内全球推出。此前EFF等组织批评该政策让用户二选一，Migliaccio &amp; Rathod律所已就其AI训练做法启动调查，谷歌未说明撤回原因。</description>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
+    </item>
 
     <item>
         <title>办公软件三十年铁幕，被亚马逊的光标撕开了一道口子</title>
         <link>https://www.laoyaoba.com/n/1149547</link>
         <guid>https://www.laoyaoba.com/n/1149547</guid>
         <description>11月30日，AWS在re:Invent大会公布Quick Docs、Quick Sheets与Quick Slides三款AI原生办公应用，正面切入微软Office与谷歌Workspace。产品以智能体在文件内干活并留修订痕迹，定价Plus档每月每用户20美元。亚马逊凭借AWS单季459亿美元销售额进军办公软件；</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1149544</link>
         <guid>https://www.laoyaoba.com/n/1149544</guid>
         <description>AWS发布开源Fine-Tuning FLOPs Meter工具包，在SageMaker AI实时计量大模型微调算力，按欧盟GPAI指南三分之一规则判定3.3×10²²默认阈值或30%相对阈值，JSON合规记录落盘S3与DynamoDB。欧盟执法权2026年8月落地，合规计量成出海刚需。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1149541</link>
         <guid>https://www.laoyaoba.com/n/1149541</guid>
         <description>Pinecone披露数据平面迁移：2024年8月的77个托管Postgres数据库已于2026年9月底全部下线，元数据迁入自托管FoundationDB，WAL元数据与向量目录迁入对象存储，全程不停写，元数据成本降至约二十分之一，迁移历时六个月，借助TLA+模型检查与编码智能体提效。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1149538</link>
         <guid>https://www.laoyaoba.com/n/1149538</guid>
         <description>珂玛科技12月1日公告，拟以约1.59亿元通过“老股受让+现金增资”取得艾成科技23.50%股权。一家利润承压的上市公司股一家仍在亏损的参股公司，且明确不并表、盈利兑现最早要到2027年。表面看，这更像一笔“战略占位”而非财务驱动的交易。但若将这笔交易放回中国陶瓷基板产业的真实分层结构中审视，珂玛科技购买的，恰恰不在已经“卷”成红海的覆铜板环节，而在其上游那道尚未被国产化撬开的窄门。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1149537</link>
         <guid>https://www.laoyaoba.com/n/1149537</guid>
         <description>2026年11月30日，Anthropic CEO阿莫代伊宣布将下一代前沿模型预训练推迟至明年1月，至少延后六周，并提出风险评估、第三方测试、派驻独立评估员、为递归自我改进设60至90天等待期等五项立法原则；数小时后OpenAI的奥特曼与布罗克曼发文，主张为超级智能设可演进的动态上限。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1149536</link>
         <guid>https://www.laoyaoba.com/n/1149536</guid>
         <description>近日，能源科技研发商Nomadic Drone获得600万美元种子轮融资，本轮融资由Foundamental领投，Verve Ventures、Outlander VC、Cyan Ventures、Asia2G Capital参投。公司主打高压线路自充电巡检无人机，面向电网运营商提供一体化线路监测服务。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1149534</link>
         <guid>https://www.laoyaoba.com/n/1149534</guid>
         <description>2026年11月30日，Databricks Ventures入股漏洞利用预测公司Empirical Security，EPSS与MCP服务器同日上架Databricks Marketplace。据其自测，7500个修复预算下Foundation V2覆盖30天内93%被实际利用漏洞，EPSS为59%，CVSS仅5%；</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1149532</link>
         <guid>https://www.laoyaoba.com/n/1149532</guid>
         <description>近日，企业AI智能体开发商Atsumell获得1.83亿日元Pre-A轮融资，投资方为SMBC Venture Capital、Co-Founder Fund Investment Limited Partnership。公司核心产品为面向AI落地前置环节的业务梳理FaaS平台Kakusill，服务大型制造、金融、医药企业及系统集成商。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1149531</link>
         <guid>https://www.laoyaoba.com/n/1149531</guid>
         <description>亚马逊团队2026年11月30日发布博客，汇总SALT、MURPHY、RAD、投影蒸馏、PINT、AHEAD、ExecTune七篇论文，直指可验证奖励强化学习中终局奖励均摊到每个动作的功劳分配难题，以轨迹图合并、奖励对齐蒸馏、特权信息内化提升样本效率，并从一个编码示例提炼五条训练经验。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1149530</link>
         <guid>https://www.laoyaoba.com/n/1149530</guid>
         <description>近日，人工智能平台开发商Verra获得500万美元种子轮融资，由Kearny Jackson领投，Petra、Andreessen Horowitz-a16z参投。Verra主打面向管理咨询行业的智能体操作系统，定位企业机构记忆层，产品已落地多家专业咨询机构。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1149527</link>
         <guid>https://www.laoyaoba.com/n/1149527</guid>
         <description>近日，阿联酋支付平台Ziina获得5200万美元B轮融资，本轮融资由Altos Ventures、Spice Expeditions联合领投，Long Journey Ventures、Y Combinator等多家机构参投。Ziina致力于简化中东金融服务，用户可通过其应用绑定银行账户，无需提供银行账号即可向联系人转账。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1149525</link>
         <guid>https://www.laoyaoba.com/n/1149525</guid>
         <description>语音AI代理服务商Mawj近日获得A轮融资，由SEEDRA Ventures领投，Impact46、Sharaka Capital参投。Mawj主打适配沙特及海湾阿拉伯方言的客户服务AI，面向中东企业提供订阅式多模态客服AI解决方案，业务覆盖17个行业。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1149523</link>
         <guid>https://www.laoyaoba.com/n/1149523</guid>
         <description>近日，景立构科技宣布完成Pre-天使轮融资。至此，公司不到半年内连续完成三轮融资，累计融资金额数千万元人民币。本轮投资方包括小苗朗程、国海创新资本、美的投资、加速进化和君桐资本，鞍羽资本担任独家财务顾问。景立构科技专注于三维空间智能计算，助力下一代空间智能发展。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1149521</link>
         <guid>https://www.laoyaoba.com/n/1149521</guid>
         <description>三星电机历史上首次拒绝苹果MLCC降价要求，称不提价则分配专用产能几乎没有经济效益。AI服务器带动高容MLCC需求激增，交货周期拉长至40周，为历史均值的三倍多。大摩预计全球MLCC市场规模将从2025年的146.7亿美元增长至2030年的316.6亿美元，五年间扩大至2.16倍。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
     <item>
@@ -123,47 +163,7 @@
         <link>https://www.laoyaoba.com/n/1149518</link>
         <guid>https://www.laoyaoba.com/n/1149518</guid>
         <description>12月1日，韩国KB证券透露，三星电子已完成2027年HBM4的供应定价谈判，三星HBM的平均售价（ASP）将较前一年上涨约150%。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>中国光谷先进封装与AI芯片产业大会开幕</title>
-        <link>https://www.laoyaoba.com/n/1149517</link>
-        <guid>https://www.laoyaoba.com/n/1149517</guid>
-        <description>11月26日，中国光谷先进封装与AI芯片产业大会在中国光谷科技会展中心开幕，主题为“先进封装升级 赋能智芯生态”，吸引全国产业代表、专家及创新团队千余人参与。多位院士围绕后摩尔时代计算范式、高性能键合技术与装备、光电互连、具身智能等前沿议题作报告。会上，工信部人才交流中心与江城实验室签署战略合作协议，武汉、长沙、南昌三市签署人才发展合作协议，携手共筑集成电路人才高地，江城芯动力创新港正式揭牌。第八届全国“创业之芯”大赛总决赛将于27日举行，48强团队角逐特等奖“江城之芯”。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>6G发展大会｜前沿成果亮相 记者带你解码万物智联新图景</title>
-        <link>https://www.laoyaoba.com/n/1149513</link>
-        <guid>https://www.laoyaoba.com/n/1149513</guid>
-        <description>2026年6G发展大会在上海松江启幕。大会成果展区集中展出一批硬核前沿技术成果，直观勾勒出6G万物智联的未来图景。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>机构：AI重塑NAND供需格局 长期协议锁定多家厂商2027、2028年过半产能</title>
-        <link>https://www.laoyaoba.com/n/1149511</link>
-        <guid>https://www.laoyaoba.com/n/1149511</guid>
-        <description>Counterpoint报告显示，2026年三季度全球NAND位元出货量环比增长6%、同比增长14%；SK海力士与14家大客户签下的长期协议覆盖其2027、2028年至少50%产能，铠侠2027年产能已全部售罄，NAND正从大宗现货商品转向合约定价产品。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>韩国11月半导体出口额激增264.9%至629.8亿美元</title>
-        <link>https://www.laoyaoba.com/n/1149509</link>
-        <guid>https://www.laoyaoba.com/n/1149509</guid>
-        <description>韩国11月出口额1216.4亿美元、同比增长100.2%，其中半导体629.8亿美元、增长264.9%、占出口总额51.8%；前11个月累计1.0518万亿美元，首次突破1万亿美元。</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>2026科漂创新创业大会启幕在即</title>
-        <link>https://www.laoyaoba.com/n/1149510</link>
-        <guid>https://www.laoyaoba.com/n/1149510</guid>
-        <description>2026科漂创新创业大会启幕在即</description>
-        <pubDate>Tue, 01 Dec 2026 09:00:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:15:56 GMT</pubDate>
     </item>
 
 </channel>
