@@ -4,14 +4,70 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Tue, 01 Dec 2026 08:30:52 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 08:45:50 GMT</lastBuildDate>
+
+    <item>
+        <title>1.59亿元参股亏损企业，零部件供应商珂玛科技剑指何方？</title>
+        <link>https://www.laoyaoba.com/n/1149538</link>
+        <guid>https://www.laoyaoba.com/n/1149538</guid>
+        <description>珂玛科技12月1日公告，拟以约1.59亿元通过“老股受让+现金增资”取得艾成科技23.50%股权。一家利润承压的上市公司股一家仍在亏损的参股公司，且明确不并表、盈利兑现最早要到2027年。表面看，这更像一笔“战略占位”而非财务驱动的交易。但若将这笔交易放回中国陶瓷基板产业的真实分层结构中审视，珂玛科技购买的，恰恰不在已经“卷”成红海的覆铜板环节，而在其上游那道尚未被国产化撬开的窄门。</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>AI前沿的第一次集体踩刹车：给“失控的加速器”相个面</title>
+        <link>https://www.laoyaoba.com/n/1149537</link>
+        <guid>https://www.laoyaoba.com/n/1149537</guid>
+        <description>2026年11月30日，Anthropic CEO阿莫代伊宣布将下一代前沿模型预训练推迟至明年1月，至少延后六周，并提出风险评估、第三方测试、派驻独立评估员、为递归自我改进设60至90天等待期等五项立法原则；数小时后OpenAI的奥特曼与布罗克曼发文，主张为超级智能设可演进的动态上限。</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Nomadic Drone获600万美元种子轮融资，主打电网巡检无人机</title>
+        <link>https://www.laoyaoba.com/n/1149536</link>
+        <guid>https://www.laoyaoba.com/n/1149536</guid>
+        <description>近日，能源科技研发商Nomadic Drone获得600万美元种子轮融资，本轮融资由Foundamental领投，Verve Ventures、Outlander VC、Cyan Ventures、Asia2G Capital参投。公司主打高压线路自充电巡检无人机，面向电网运营商提供一体化线路监测服务。</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>利用预测定下限，安全湖仓扩上限：Databricks Ventures入股Empirical Security，漏洞修复优先级迈向数据驱动的“标配化”演进</title>
+        <link>https://www.laoyaoba.com/n/1149534</link>
+        <guid>https://www.laoyaoba.com/n/1149534</guid>
+        <description>2026年11月30日，Databricks Ventures入股漏洞利用预测公司Empirical Security，EPSS与MCP服务器同日上架Databricks Marketplace。据其自测，7500个修复预算下Foundation V2覆盖30天内93%被实际利用漏洞，EPSS为59%，CVSS仅5%；</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Atsumell获1.83亿日元Pre-A轮融资，系企业AI智能体开发商</title>
+        <link>https://www.laoyaoba.com/n/1149532</link>
+        <guid>https://www.laoyaoba.com/n/1149532</guid>
+        <description>近日，企业AI智能体开发商Atsumell获得1.83亿日元Pre-A轮融资，投资方为SMBC Venture Capital、Co-Founder Fund Investment Limited Partnership。公司核心产品为面向AI落地前置环节的业务梳理FaaS平台Kakusill，服务大型制造、金融、医药企业及系统集成商。</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>轨迹图、奖励对齐与后见之明，而非更多Rollout，正在决定智能体后训练的样本效率</title>
+        <link>https://www.laoyaoba.com/n/1149531</link>
+        <guid>https://www.laoyaoba.com/n/1149531</guid>
+        <description>亚马逊团队2026年11月30日发布博客，汇总SALT、MURPHY、RAD、投影蒸馏、PINT、AHEAD、ExecTune七篇论文，直指可验证奖励强化学习中终局奖励均摊到每个动作的功劳分配难题，以轨迹图合并、奖励对齐蒸馏、特权信息内化提升样本效率，并从一个编码示例提炼五条训练经验。</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Verra获500万美元种子轮融资，主打管理咨询智能体操作系统</title>
+        <link>https://www.laoyaoba.com/n/1149530</link>
+        <guid>https://www.laoyaoba.com/n/1149530</guid>
+        <description>近日，人工智能平台开发商Verra获得500万美元种子轮融资，由Kearny Jackson领投，Petra、Andreessen Horowitz-a16z参投。Verra主打面向管理咨询行业的智能体操作系统，定位企业机构记忆层，产品已落地多家专业咨询机构。</description>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
+    </item>
 
     <item>
         <title>Ziina获得5200万美元B轮融资，系阿联酋支付平台</title>
         <link>https://www.laoyaoba.com/n/1149527</link>
         <guid>https://www.laoyaoba.com/n/1149527</guid>
         <description>近日，阿联酋支付平台Ziina获得5200万美元B轮融资，本轮融资由Altos Ventures、Spice Expeditions联合领投，Long Journey Ventures、Y Combinator等多家机构参投。Ziina致力于简化中东金融服务，用户可通过其应用绑定银行账户，无需提供银行账号即可向联系人转账。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1149525</link>
         <guid>https://www.laoyaoba.com/n/1149525</guid>
         <description>语音AI代理服务商Mawj近日获得A轮融资，由SEEDRA Ventures领投，Impact46、Sharaka Capital参投。Mawj主打适配沙特及海湾阿拉伯方言的客户服务AI，面向中东企业提供订阅式多模态客服AI解决方案，业务覆盖17个行业。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1149523</link>
         <guid>https://www.laoyaoba.com/n/1149523</guid>
         <description>近日，景立构科技宣布完成Pre-天使轮融资。至此，公司不到半年内连续完成三轮融资，累计融资金额数千万元人民币。本轮投资方包括小苗朗程、国海创新资本、美的投资、加速进化和君桐资本，鞍羽资本担任独家财务顾问。景立构科技专注于三维空间智能计算，助力下一代空间智能发展。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1149521</link>
         <guid>https://www.laoyaoba.com/n/1149521</guid>
         <description>三星电机历史上首次拒绝苹果MLCC降价要求，称不提价则分配专用产能几乎没有经济效益。AI服务器带动高容MLCC需求激增，交货周期拉长至40周，为历史均值的三倍多。大摩预计全球MLCC市场规模将从2025年的146.7亿美元增长至2030年的316.6亿美元，五年间扩大至2.16倍。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1149518</link>
         <guid>https://www.laoyaoba.com/n/1149518</guid>
         <description>12月1日，韩国KB证券透露，三星电子已完成2027年HBM4的供应定价谈判，三星HBM的平均售价（ASP）将较前一年上涨约150%。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1149517</link>
         <guid>https://www.laoyaoba.com/n/1149517</guid>
         <description>11月26日，中国光谷先进封装与AI芯片产业大会在中国光谷科技会展中心开幕，主题为“先进封装升级 赋能智芯生态”，吸引全国产业代表、专家及创新团队千余人参与。多位院士围绕后摩尔时代计算范式、高性能键合技术与装备、光电互连、具身智能等前沿议题作报告。会上，工信部人才交流中心与江城实验室签署战略合作协议，武汉、长沙、南昌三市签署人才发展合作协议，携手共筑集成电路人才高地，江城芯动力创新港正式揭牌。第八届全国“创业之芯”大赛总决赛将于27日举行，48强团队角逐特等奖“江城之芯”。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1149513</link>
         <guid>https://www.laoyaoba.com/n/1149513</guid>
         <description>2026年6G发展大会在上海松江启幕。大会成果展区集中展出一批硬核前沿技术成果，直观勾勒出6G万物智联的未来图景。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1149511</link>
         <guid>https://www.laoyaoba.com/n/1149511</guid>
         <description>Counterpoint报告显示，2026年三季度全球NAND位元出货量环比增长6%、同比增长14%；SK海力士与14家大客户签下的长期协议覆盖其2027、2028年至少50%产能，铠侠2027年产能已全部售罄，NAND正从大宗现货商品转向合约定价产品。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1149509</link>
         <guid>https://www.laoyaoba.com/n/1149509</guid>
         <description>韩国11月出口额1216.4亿美元、同比增长100.2%，其中半导体629.8亿美元、增长264.9%、占出口总额51.8%；前11个月累计1.0518万亿美元，首次突破1万亿美元。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1149510</link>
         <guid>https://www.laoyaoba.com/n/1149510</guid>
         <description>2026科漂创新创业大会启幕在即</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1149507</link>
         <guid>https://www.laoyaoba.com/n/1149507</guid>
         <description>长电科技、通富微电、华天科技2026年三季报显示，先进封装收入占比成增长成色分水岭：长电科技先进封装贡献78.5%增量，华天科技业绩加速最突出，资本开支已先行投入，2027年产能爬坡将兑现长期增量。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1149506</link>
         <guid>https://www.laoyaoba.com/n/1149506</guid>
         <description>第十一届全国集创赛“法动企业命题”赛道即将盛大开启！法动科技连续三年为全国集创赛命题，以射频为基座向AI技术与先进封装纵深拓展。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
     <item>
@@ -107,63 +163,7 @@
         <link>https://www.laoyaoba.com/n/1149504</link>
         <guid>https://www.laoyaoba.com/n/1149504</guid>
         <description>11月19日至20日，ICCAD Expo 2026在北京亦庄举行，吸引350多家展商、8000多位行业人士到场。大会主席魏少军教授在主旨报告中指出，AI正成为驱动产业增长的重要引擎，产业界应从芯片思维转向系统思维，加强芯片、软件与系统协同，并牢牢把握智能化发展方向，主动拥抱人工智能浪潮。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>MDC 2026｜今年最值得关注的国产GPU大会，完整议程抢先看</title>
-        <link>https://www.laoyaoba.com/n/1149496</link>
-        <guid>https://www.laoyaoba.com/n/1149496</guid>
-        <description>摩尔线程MUSA+开发者大会2026将于12月29日至30日在北京中关村国际创新中心举行，设主论坛及9场分论坛，聚焦全功能GPU与MUSA架构成果、AI模型训练及物理AI等方向。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>深耕半导体早期价值投资 中南创投基金以全链条图谱与产业生态赋能硬科技</title>
-        <link>https://www.laoyaoba.com/n/1149492</link>
-        <guid>https://www.laoyaoba.com/n/1149492</guid>
-        <description>从完成全链条行业图谱到重仓早期设备与材料，中南创投基金及王建晖以卓越的账面回报与扎实的生态赋能，展现了硬科技早期投资机构与投资人的标杆实力。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>芯聆半导体获B+轮融资，系高端混合信号功率芯片供应商</title>
-        <link>https://www.laoyaoba.com/n/1149469</link>
-        <guid>https://www.laoyaoba.com/n/1149469</guid>
-        <description>近日，高端混合信号功率芯片供应商芯聆半导体获得B+轮融资，本轮融资由雅创芯和领投，卓璞资本、苏高新金控、苏高新创投参投。芯聆半导体多通道车规级Class D芯片已正式流片，产品可应用于新能源车多类场景。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>观界启策获得数千万元种子轮融资，系自主实验室整体解决方案提供商</title>
-        <link>https://www.laoyaoba.com/n/1149467</link>
-        <guid>https://www.laoyaoba.com/n/1149467</guid>
-        <description>近日，自主实验室整体解决方案提供商观界启策宣布完成数千万元种子轮融资，本轮投资方由一家具身智能头部企业、一家AI for Science领域头部企业和检验检测上市公司实朴检测共同组成，三方将提供产业资源与协同支持。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>在手订单23亿，河北光芯片设备“小巨人”拟IPO</title>
-        <link>https://www.laoyaoba.com/n/1149464</link>
-        <guid>https://www.laoyaoba.com/n/1149464</guid>
-        <description>光芯片后道设备商圣昊光电提交IPO辅导备案，辅导券商广发证券。公司2025年营收1.45亿元、首次扭亏，截至2026年9月在手订单超23亿元、排期至2028年，2026年营收目标9亿元。其设备加代工的双轮模式，正卡在AI算力驱动光芯片扩产与后道测试设备国产替代的交汇点上。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>灵睿智芯完成数亿元Pre-A+轮融资，开启“协同前置”新范式</title>
-        <link>https://www.laoyaoba.com/n/1144902</link>
-        <guid>https://www.laoyaoba.com/n/1144902</guid>
-        <description>灵睿智芯完成数亿元Pre-A+轮融资，在智能体时代，场景方正在从产品的“买家”提前变身为架构的“共创者”。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>多家车企公布11月交付数据：零跑、小鹏、小米、理想等表现亮眼</title>
-        <link>https://www.laoyaoba.com/n/1149459</link>
-        <guid>https://www.laoyaoba.com/n/1149459</guid>
-        <description>2026年12月1日，多家车企公布11月交付数据：零跑汽车连续五个月单月破10万辆；小鹏集团交付60,041辆；长安启源连续2个月站稳6万辆台阶；广汽铂智品牌累计交付突破20万辆；小米汽车超5万辆；理想汽车交付45,250辆；蔚来交付34,323辆；极氪、深蓝分别交付32,879辆和30,088辆，各车企表现亮眼。</description>
-        <pubDate>Tue, 01 Dec 2026 08:30:52 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:45:50 GMT</pubDate>
     </item>
 
 </channel>
