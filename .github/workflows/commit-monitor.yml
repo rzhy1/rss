@@ -1,10 +1,11 @@
 name: Monitor GitHub commits
 on:
   workflow_dispatch:
+
 permissions:
   contents: write
 concurrency:
-  group: commit-monitor
+  group: rss-repo-lock
   cancel-in-progress: false
 jobs:
   monitor:
@@ -23,5 +24,6 @@ jobs:
           git add commit-monitor/data/state.json commit-monitor/public/*.xml
           if ! git diff --cached --quiet; then
             git commit -m 'Update monitored commit feeds'
+            git pull --rebase --autostash origin main
             git push
           fi
