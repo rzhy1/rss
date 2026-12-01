@@ -2,6 +2,9 @@ name: Generate RSS
 
 on:
   workflow_dispatch: 
+concurrency:
+  group: rss-repo-lock
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -25,4 +28,5 @@ jobs:
         git config --global user.email 'github-actions[bot]@users.noreply.github.com'
         git add rss.xml
         git commit -m "Auto update RSS" || exit 0
+        git pull --rebase --autostash origin main
         git push
