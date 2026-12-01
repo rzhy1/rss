@@ -4,14 +4,86 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Tue, 01 Dec 2026 04:45:50 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 05:09:03 GMT</lastBuildDate>
+
+    <item>
+        <title>超级智能的第一道红线：OpenAI两原则、困惑度标尺与可监测性关口</title>
+        <link>https://www.laoyaoba.com/n/1149423</link>
+        <guid>https://www.laoyaoba.com/n/1149423</guid>
+        <description>OpenAI于11月30日由奥特曼与布罗克曼联署发文，提出超级智能安全标准两项原则：为超级智能相对人类的智能水平设可演进上限，跨越能力阈值须先证明防护到位，并以困惑度为能力度量基础，承诺公开困惑度进展。同日Anthropic宣布推迟下一代模型预训练六周，两大前沿实验室罕见同向减速。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>300万个模型背后，开源AI走进“十分之一时间”</title>
+        <link>https://www.laoyaoba.com/n/1149421</link>
+        <guid>https://www.laoyaoba.com/n/1149421</guid>
+        <description>Hugging Face于2026年11月30日发布《2026年秋季开源现状报告》（北京时间12月1日经凤凰网科技、金十数据等媒体传入国内）。报告显示：开放模型在多数基准测试上距专有前沿仅2至5个月，部分场景成本约为专有模型的十分之一；Qwen3.8-27B首月获赞超1.3万创平台最快纪录，最受欢迎开放模型多数来自中国；平台机器人数据集一年增至15倍，科研数据集同比增长逾4倍。本文以吴晓波式的产业叙事，解读这份报告背后的生态变局。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>谷歌Antigravity推出Orchestrator动态编排：智能体竞争从模型分数转向任务级调度</title>
+        <link>https://www.laoyaoba.com/n/1149419</link>
+        <guid>https://www.laoyaoba.com/n/1149419</guid>
+        <description>谷歌Antigravity推出Orchestrator、/swarm与Remote Agents：单任务内自动切换Carbon与Hydrogen，Terminal-Bench 4.0快19%、省24%配额，成功率接近Carbon；超10万谷歌员工使用，竞争焦点转向任务级调度与治理。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Kepler Communications获6.15亿美元D轮融资，专注物联网通讯</title>
+        <link>https://www.laoyaoba.com/n/1149418</link>
+        <guid>https://www.laoyaoba.com/n/1149418</guid>
+        <description>近日，物联网通讯企业Kepler Communications获得6.15亿美元D轮融资，由Georgian Partners领投，多家机构及个人参投。公司专注于机器间通讯交流，致力于开发室内蜂窝数据网络。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>1.2B参数、37项基准：Mistral Clipstral重画多模态嵌入的性价比边界</title>
+        <link>https://www.laoyaoba.com/n/1149416</link>
+        <guid>https://www.laoyaoba.com/n/1149416</guid>
+        <description>法国AI公司Mistral AI于2026年11月30日发布开放权重多模态嵌入模型Mistral Multimodal Embed（别名Clipstral），总参数量约1.2B（精确口径1.24B），将图像、视频与多语言文本嵌入统一共享向量空间；官方称其在参数量不超过4B的开放权重多模态模型中图像与视频检索表现最强，权重与推理代码以Apache 2.0许可在Hugging Face开放。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Riverlane获得1.4亿美元D轮融资，系量子计算软件开发商</title>
+        <link>https://www.laoyaoba.com/n/1149415</link>
+        <guid>https://www.laoyaoba.com/n/1149415</guid>
+        <description>近日，量子计算软件开发商Riverlane获得1.4亿美元D轮融资，本轮融资由Planet First Partners领投，AMD、英伟达等多家机构参投。Riverlane致力于将量子计算机从实验技术转变为商业产品，通过优化底层硬件的量子电路性能和量子软件释放量子计算机功能。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>万象智维完成近亿元天使系列融资 专注端侧AI基础设施</title>
+        <link>https://www.laoyaoba.com/n/1149413</link>
+        <guid>https://www.laoyaoba.com/n/1149413</guid>
+        <description>近日，万象智维宣布近半年连续完成天使轮、天使+轮及天使++轮三轮融资，累计融资近亿元，最新一轮引入华宝新能作为产业投资方。万象智维专注于端侧AI软硬件基础设施与端侧智能技术，为企业提供模型部署、多芯片适配等解决方案。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>晟联科完成超亿元战略融资，由美的资本领投</title>
+        <link>https://www.laoyaoba.com/n/1149412</link>
+        <guid>https://www.laoyaoba.com/n/1149412</guid>
+        <description>近日，半导体芯片IP设计服务商晟联科宣布完成超亿元战略融资，本轮融资由美的资本领投，半导体领域资深财务机构跟投。募集资金将主要用于下一代AI算力基础设施研发、高速接口IP迭代、800G DSP Retimer等互联芯片产业化及相关能力建设。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>迁移科技完成近2亿元Pre-C轮融资，系3D工业相机及视觉系统供应商</title>
+        <link>https://www.laoyaoba.com/n/1149411</link>
+        <guid>https://www.laoyaoba.com/n/1149411</guid>
+        <description>近日，3D工业相机和3D视觉系统供应商迁移科技宣布完成Pre-C轮系列融资，累计融资金额近2亿元人民币。本轮融资新增投资方包括杭州人才基金、海愿资本、山东产投、杭州科创基金和数安基金等，老股东华旦资本超额跟投，资金将主要用于端侧物理智能体技术迭代、全球销售渠道拓展及产业化落地。</description>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
+    </item>
 
     <item>
         <title>霞智科技完成数千万元A+轮融资，系商用清洁机器人研发商</title>
         <link>https://www.laoyaoba.com/n/1149409</link>
         <guid>https://www.laoyaoba.com/n/1149409</guid>
         <description>近日，商用清洁机器人研发商霞智科技完成数千万元A+轮融资。公司聚焦商用智能服务机器人、3D视觉+AI+5G融合两大技术方向，围绕智能服务机器人系列进行产品布局。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1149408</link>
         <guid>https://www.laoyaoba.com/n/1149408</guid>
         <description>11月30日，甬矽电子公告称控股股东宁波甬顺芯拟以10.08亿元受让控股子公司甬矽半导体20%股权，公司放弃优先购买权。交易完成后甬矽电子持股比例不变，仍为控股股东且合并报表范围不变。本次控股股东增资子公司，体现对半导体封装业务长期发展的信心，也为甬矽半导体产能扩张补充资金支持。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1149407</link>
         <guid>https://www.laoyaoba.com/n/1149407</guid>
         <description>珂玛科技拟通过股权收购及现金增资的一揽子方式取得艾成科技23.5%股权，以拓宽业务边界、提高经营规模。艾成科技主要从事陶瓷基片及陶瓷覆铜板的研发、量产与销售，面向功率半导体模块等高散热封装场景提供陶瓷基板解决方案。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1149406</link>
         <guid>https://www.laoyaoba.com/n/1149406</guid>
         <description>2026年11月30日，FPD光电玻璃精加工服务商沃格光电发布定增预案，拟向特定对象发行A股股票，募集资金总额不超过15亿元。募资扣除发行费用后，将用于玻璃基MiniLED显示背光模组项目，以及补充流动资金、偿还银行贷款，优化业务布局与资本结构。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1149403</link>
         <guid>https://www.laoyaoba.com/n/1149403</guid>
         <description>2026年11月30日，一汽解放、经纬恒润、四维图新同日公告：挚途科技以增资扩股方式收购鱼快创领69.4751%股权，五家股东以所持股权作价合计约14.05亿元认购挚途新增注册资本。交易后鱼快创领成为挚途控股子公司，挚途投后估值约50.72亿元；</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1149402</link>
         <guid>https://www.laoyaoba.com/n/1149402</guid>
         <description>光模块量价齐升与AI PCB供需紧张构成双重景气支撑。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1149397</link>
         <guid>https://www.laoyaoba.com/n/1149397</guid>
         <description>11月27日，2026中关村量子大会“量子安全”分论坛在北京举行，沐创CEO朱敏作主题报告，分享三代软件定义抗量子密码芯片架构与从芯片评估到系统迁移的落地路径。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1149386</link>
         <guid>https://www.laoyaoba.com/n/1149386</guid>
         <description>RDI生态・RISC-V+AI新兴算力峰会2026在武汉光谷举办，为旌科技携首款全国产RISC-V架构端侧AI视觉芯片VS815V亮相，展示产品落地进展与技术成果。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1149383</link>
         <guid>https://www.laoyaoba.com/n/1149383</guid>
         <description>零跑汽车12月1日公布11月交付数据，当月交付新车111823台，同比增长59%，连续五个月单月交付超10万台；2026年前11个月海外出口累计超20万台，提前完成全年出口目标。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1149382</link>
         <guid>https://www.laoyaoba.com/n/1149382</guid>
         <description>小米汽车公布11月交付量超50000台，并同步上线12月购车权益。指定版本现车新增限时金融方案，支持5年分期、前2年0息，近似折算年化利率2.24%起，SU7现车月供1500元起。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
     <item>
@@ -91,79 +163,7 @@
         <link>https://www.laoyaoba.com/n/1149381</link>
         <guid>https://www.laoyaoba.com/n/1149381</guid>
         <description>深蓝汽车公布11月全球销量30088辆，已连续三个月月销超3万辆。智能化方面，深蓝成为星驰辅助驾驶首批搭载品牌，全新深蓝SO7、LO7 AI激光版进阶上市，限时权益价14.99万元起。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>Hugging Face最新报告：中国模型领跑全球开源AI，性能落后闭源模型2-5个月</title>
-        <link>https://www.laoyaoba.com/n/1149378</link>
-        <guid>https://www.laoyaoba.com/n/1149378</guid>
-        <description>北京时间12月1日，全球知名AI开源社区Hugging Face发布《2026年秋季开源现状报告》。报告显示，阿里千问、月之暗面Kimi、DeepSeek等中国模型占据平台最受欢迎开放模型中的多数席位。领先开放模型在部分基准测试中达到相近成绩的时间比顶尖闭源模型晚2至5个月，部分场景下使用成本约为后者的十分之一。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>小鹏集团11月交付首破6万台 多项业务、全球化布局持续推进</title>
-        <link>https://www.laoyaoba.com/n/1149379</link>
-        <guid>https://www.laoyaoba.com/n/1149379</guid>
-        <description>小鹏集团11月交付新车60041台，同比增长63%，单月交付首次突破6万台，累计交付超140万台。第三季度交付11.8万台、营收242.80亿元均创历史新高。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>起亚宣布墨西哥市场累计销量突破100万辆</title>
-        <link>https://www.laoyaoba.com/n/1149376</link>
-        <guid>https://www.laoyaoba.com/n/1149376</guid>
-        <description>韩国汽车制造商起亚周二表示，在进入墨西哥市场约11年后，其在当地的累计汽车销量已突破100万辆。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>沧州明珠湿法锂电隔膜项目一期首条生产线正式投产</title>
-        <link>https://www.laoyaoba.com/n/1149377</link>
-        <guid>https://www.laoyaoba.com/n/1149377</guid>
-        <description>12月1日，沧州明珠发布公告，公司年产12亿平米湿法锂离子电池隔膜项目（一期）一条生产线正式投产，该生产线年设计产能1.5亿平方米。项目总投资35亿元，规划建设8条湿法锂电隔膜生产线，分两期实施；一期投资17亿元，规划年产6亿平方米，建设4条生产线。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>当升科技拟投3.04亿元建设年产2000吨固态电解质项目</title>
-        <link>https://www.laoyaoba.com/n/1149375</link>
-        <guid>https://www.laoyaoba.com/n/1149375</guid>
-        <description>11月30日，当升科技公告拟通过控股子公司当升科技（常州）新材料有限公司投资3.04亿元，在常州市金坛区建设年产2000吨氧化物固态电解质生产线及配套设施，建设周期14个月。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>鼎阳科技发布SDS2000XP HD系列高分辨率数字示波器</title>
-        <link>https://www.laoyaoba.com/n/1149373</link>
-        <guid>https://www.laoyaoba.com/n/1149373</guid>
-        <description>12月1日，鼎阳科技发布公告，于2026年11月30日正式推出SDS2000XP HD系列高分辨率数字示波器。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>沃格光电拟募资不超15亿元，布局玻璃基Mini LED赛道</title>
-        <link>https://www.laoyaoba.com/n/1149370</link>
-        <guid>https://www.laoyaoba.com/n/1149370</guid>
-        <description>12月1日，沃格光电发布2026年度向特定对象发行A股股票预案，拟募集资金总额不超过15亿元。其中10.6亿元投向玻璃基Mini LED显示背光模组项目，该项目由子公司江西德虹显示实施，建设期24个月，达产后将形成年产605万片玻璃基Mini LED背光模组产能；其余4.4亿元用于补充流动资金及偿还银行贷款。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>源杰科技拟投建苏州光电半导体研发和制造项目 总投资不超12亿元</title>
-        <link>https://www.laoyaoba.com/n/1149369</link>
-        <guid>https://www.laoyaoba.com/n/1149369</guid>
-        <description>12月1日，源杰科技公告称，全资子公司源杰半导体科技（苏州）有限责任公司拟投资建设苏州光电半导体研发和制造项目，总投资不超过12亿元，建设期12个月。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>统领前沿，计赋智造｜2026 先进智造实验设计与数据分析前沿研讨会在武汉光谷举行</title>
-        <link>https://www.laoyaoba.com/n/1149362</link>
-        <guid>https://www.laoyaoba.com/n/1149362</guid>
-        <description>从经验试错到设计驱动：林共进院士、杨斯元教授领衔，共探国产工业统计软件的路径。</description>
-        <pubDate>Tue, 01 Dec 2026 04:45:50 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:09:03 GMT</pubDate>
     </item>
 
 </channel>
