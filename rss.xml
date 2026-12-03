@@ -4,14 +4,38 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Thu, 03 Dec 2026 03:30:54 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 03:45:56 GMT</lastBuildDate>
+
+    <item>
+        <title>人形机器人迈向规模化 ST以系统集成、产线验证与安全底座破题</title>
+        <link>https://www.laoyaoba.com/n/1150702</link>
+        <guid>https://www.laoyaoba.com/n/1150702</guid>
+        <description>在2026意法半导体人形机器人媒体沟通会上，ST全球应用总监Allan Lagasca表示，制造业结构化场景是人形机器人最先跑通商业闭环的沃土。ST不做整机，以系统集成、分布式边缘AI、产线实测与全链路功能安全破题，推出STM32G5、灵巧手与多模态视觉等方案，并在半导体封测工厂部署人形机器人验证。其还借力GaN、SiC等第三代半导体夯实性能底座，定位物理AI时代人形机器人产业的基础设施伙伴。</description>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Databricks洽谈新一轮融资，估值达2320亿美元</title>
+        <link>https://www.laoyaoba.com/n/1150700</link>
+        <guid>https://www.laoyaoba.com/n/1150700</guid>
+        <description>据知情人士称，Databricks正洽谈新一轮融资，估值达2320亿美元（不含新募资金），讨论募集20亿至30亿美元，TPG正谈判领投。若完成，估值将较2026年8月1900亿美元的上轮私募高出逾20%，并保住全球第三大最具价值私人公司排名。</description>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>日产化学拟投资约100亿日元在中国建厂 布局本土芯片材料生产</title>
+        <link>https://www.laoyaoba.com/n/1150695</link>
+        <guid>https://www.laoyaoba.com/n/1150695</guid>
+        <description>据报道，日本日产化学计划通过9月设立的全资子公司在江苏省建厂，投资约100亿日元，到2030年量产光刻用抗反射涂层及多层材料；其抗反射涂层全球市场份额接近50%，瞄准中国芯片本土化生产带来的需求。</description>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
+    </item>
 
     <item>
         <title>Rapidus推迟高端AI芯片量产至2028财年后</title>
         <link>https://www.laoyaoba.com/n/1150688</link>
         <guid>https://www.laoyaoba.com/n/1150688</guid>
         <description>据报道，日本代工厂Rapidus将自2027财年下半年起量产2纳米芯片，但面向AI数据中心的高性能版本量产将推迟至2028财年或以后，主因客户追加要求过多、高性能PDK开发延期；量产爬坡与良率仍面临挑战。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +43,7 @@
         <link>https://www.laoyaoba.com/n/1150689</link>
         <guid>https://www.laoyaoba.com/n/1150689</guid>
         <description>亚马逊旗下低地球轨道卫星互联网业务Amazon Leo计划在华盛顿州普吉特海湾地区投资近20亿美元，扩建卫星生产和研发设施。项目预计支持当地超过1400个岗位。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +51,7 @@
         <link>https://www.laoyaoba.com/n/1150687</link>
         <guid>https://www.laoyaoba.com/n/1150687</guid>
         <description>壁仞科技以自研BLink™2.0与NPO光互连构建最大1024卡超节点，破解国产GPU集群扩展难题；截至2026年11月授权专利1117件，凭技术突破与知识产权体系竞逐年度技术突破奖、知识产权创新奖。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1150679</link>
         <guid>https://www.laoyaoba.com/n/1150679</guid>
         <description>裕太微电子推出YT6802系列单芯片2.5G以太网控制器，将2.5G PHY与PCIe控制器集成于单芯片，已顺利进入头部客户测试阶段。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1150678</link>
         <guid>https://www.laoyaoba.com/n/1150678</guid>
         <description>12月2日，国内半导体量检测设备重点企业御微半导体与光谷签约，其量检测设备研发生产中心落户光谷中心城，核心布局工业级原子力显微镜等设备研发与生产。该公司成立于2019年，已在掩模基板、掩模版、芯片制造和先进封装四大领域推出十余款自主知识产权量检测设备。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1150675</link>
         <guid>https://www.laoyaoba.com/n/1150675</guid>
         <description>12月2日，先锋芯科总部暨高端靶材生产基地在苏州高新区开业。该公司专注半导体核心材料，为全球OTS开关材料靶材唯一供应商、PCM相变材料靶材头部供应商，产品覆盖存储芯片、射频芯片、显示面板。新基地配置千级净化室及国内首创的ISM+VIGA悬浮式熔炼与喷粉产线，将加快高端靶材量产与国产化替代。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1150674</link>
         <guid>https://www.laoyaoba.com/n/1150674</guid>
         <description>12月10日至11日，2026 RISC-V产业发展大会将在上海张江科学会堂举行，奕行智能作为大会钻石合作伙伴亮相A202展台，围绕算力崛起、生产级应用与产业化元年三大看点，邀您共探云端AI算力未来。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1150669</link>
         <guid>https://www.laoyaoba.com/n/1150669</guid>
         <description>12月2日，PICO发布旗舰MR设备PICO Space Pro，搭载骁龙至尊空间计算处理器，以264克轻量设计释放旗舰算力，并通过AI与空间计算融合拓展沉浸式内容创作与交互体验。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1150670</link>
         <guid>https://www.laoyaoba.com/n/1150670</guid>
         <description>2026年，人工智能公司Discovery Loop获得12亿美元种子轮融资。本轮融资由Radical Ventures和Khosla Ventures领投，Lightspeed、Kleiner Perkins、Doerr Capital及谷歌等跟投，另有Geoffrey Hinton、Yann LeCun、李飞飞等200余位个人投资者参与。Discovery Loop由谷歌首席科学家Jeff Dean创办，专注于机器学习研究和工程流程自动化。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1150667</link>
         <guid>https://www.laoyaoba.com/n/1150667</guid>
         <description>英伟达要求服务器供应商立即暂停全球出货，所有订单须重走全球贸易合规审查，通常需约8周；10家主要供应商中9家前三季度自由现金流为负，第三季度库存均升至多年高点。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1150668</link>
         <guid>https://www.laoyaoba.com/n/1150668</guid>
         <description>当地时间2日，外媒Wccftech、The Information等披露称，特斯拉与SpaceX联合打造的芯片合资项目Terafab，计划向阿斯麦采购至多100台EUV光刻机，意向金额约400亿美元，并把英特尔代工作为备选方案。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1150665</link>
         <guid>https://www.laoyaoba.com/n/1150665</guid>
         <description>丽水睿昇获得2.2亿人民币A轮融资，由江丰电子通过控股子公司上海睿昇半导体科技有限公司增资，资金将主要用于公司日常经营活动相关事项。丽水睿昇主要从事半导体精密零部件的研发、生产与销售，系江丰电子控股孙公司。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1150664</link>
         <guid>https://www.laoyaoba.com/n/1150664</guid>
         <description>近日，夏仙创新获得数千万人民币种子轮融资，由广州工控领投，源余资本参投。夏仙创新专注机器人操作零样本泛化领域，提出以物体为中心的ORGA架构，可实现机器人在新物体、新场景下的操作泛化。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1150663</link>
         <guid>https://www.laoyaoba.com/n/1150663</guid>
         <description>近日，元芯光电子获得C轮融资，由中国国新领投。元芯光电子是以IDM模式自主研发、生产、测试、销售半导体激光器芯片的高科技企业，主要产品包含薄膜铌酸锂调制器/芯片、大范围可调谐激光器/芯片、DFB激光器芯片等。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -123,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1150661</link>
         <guid>https://www.laoyaoba.com/n/1150661</guid>
         <description>苹果零售门店面临iPhone Duo部分零件短缺，替换屏幕也在其列；不过，报道援引知情人士称，门店可售的新机供应已有改善。苹果本周已通过内部备忘录告知零售员工相关限制。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -131,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1150660</link>
         <guid>https://www.laoyaoba.com/n/1150660</guid>
         <description>针对美国BIS新规引发的“断供”担忧，地平线创始人兼CEO余凯凌晨在微博回应：公司已有备货，部分芯片可供货4至6个月且持续出货，整体不存在断货；部分芯片审批已到最后一步，预计1至3个月内获批。新规于11月19日生效，收紧16/14纳米及更先进节点芯片的许可交付，波及多家车企自研芯片项目。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
     <item>
@@ -139,31 +163,7 @@
         <link>https://www.laoyaoba.com/n/1150654</link>
         <guid>https://www.laoyaoba.com/n/1150654</guid>
         <description>据The Information报道，特斯拉下一代车载芯片AI4.5在开发中因GDDR改用LPDDR引发存储带宽问题，马斯克决定放弃整个项目；公司正评估为机器人设计的AI5、AI6改装上车，并考虑开发低功耗版本；替代方案落地前，车辆将继续生产现有AI4硬件。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【中标候选人公示】四川发展科创投某半导体设备项目财务尽调中介公开询比</title>
-        <link>https://www.laoyaoba.com/n/1150653</link>
-        <guid>https://www.laoyaoba.com/n/1150653</guid>
-        <description>2026年12月2日，四川发展科技创新投资私募基金管理有限公司发布某半导体设备项目聘请财务尽调中介机构公开询比的中标候选人公示，披露项目中选候选人排序，信永中和会计师事务所（特殊普通合伙）成都分所位列第一候选人。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【中标】电科四十四所快速退火设备中标候选人公示</title>
-        <link>https://www.laoyaoba.com/n/1150652</link>
-        <guid>https://www.laoyaoba.com/n/1150652</guid>
-        <description>2026年12月2日，中国电子科技集团公司第四十四研究所发布快速退火设备项目中标候选人公示，招标编号为ZKX20260424A030，排序第一的中标候选人为量伙半导体设备（上海）有限公司，报价343.6万元。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>全球测试座前十唯一中企：法特迪IPO过会，卡位AI芯片测试</title>
-        <link>https://www.laoyaoba.com/n/1150266</link>
-        <guid>https://www.laoyaoba.com/n/1150266</guid>
-        <description>12月1日，苏州法特迪科技股份有限公司创业板IPO审核获通过，2025年公司位居全球半导体测试座行业第十位，是全球前十大厂商中唯一中国境内企业。</description>
-        <pubDate>Thu, 03 Dec 2026 03:30:54 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 03:45:56 GMT</pubDate>
     </item>
 
 </channel>
