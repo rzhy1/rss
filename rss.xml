@@ -4,14 +4,30 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Thu, 03 Dec 2026 09:31:02 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 09:49:58 GMT</lastBuildDate>
+
+    <item>
+        <title>数据管道回退的难题和出路——Databricks“增量回退”测试版深度观察</title>
+        <link>https://www.laoyaoba.com/n/1150937</link>
+        <guid>https://www.laoyaoba.com/n/1150937</guid>
+        <description>Databricks于12月2日发布Spark声明式流水线“增量回退”功能测试版，可将整条流水线的表数据与流式运行状态一并回退到过去某时点，最大限度减少数据回填。本文依据知识库与联网检索素材，剖析其回退点、控制批次、钉住保留等机制，并从数据治理视角解读其价值与局限。</description>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>陈南翔：坚持应用牵引、深化产业协同，共同开拓先进封装发展空间</title>
+        <link>https://www.laoyaoba.com/n/1150929</link>
+        <guid>https://www.laoyaoba.com/n/1150929</guid>
+        <description>陈南翔认为，当前正处于同质集成和异质集成的时代，先进封装是推动异质集成产品和系统的重要驱动力。</description>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
+    </item>
 
     <item>
         <title>3200万美元！Character.ai宣布破产出售交易</title>
         <link>https://www.laoyaoba.com/n/1150913</link>
         <guid>https://www.laoyaoba.com/n/1150913</guid>
         <description>聊天机器人平台Character.ai宣布破产出售交易，拟以2470万美元现金向新公司Smirks and Pangs出售应用及业务，含非现金对价整体价值3200万美元，另以2000万美元向迪士尼出售技术授权。交易须经特拉华州破产法院12月7日听证会批准，买家不收购18岁以下用户数据。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +35,7 @@
         <link>https://www.laoyaoba.com/n/1150883</link>
         <guid>https://www.laoyaoba.com/n/1150883</guid>
         <description>上海玻纳刻科技12月3日宣布完成超10亿元人民币天使轮融资，由中金光凯领投；公司成立于2025年7月，核心团队分拆自上海微电子，是国内除佳能、尼康之外唯一的新型显示投影扫描曝光机供应商，国内首台G6大Mask投影扫描曝光机已通过头部面板企业量产验证。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +43,7 @@
         <link>https://www.laoyaoba.com/n/1150876</link>
         <guid>https://www.laoyaoba.com/n/1150876</guid>
         <description>有研硅公告收购山东有研艾斯与山东有研半导体剩余股权，将两家标的收为全资子公司。前者补齐12英寸大硅片并表规模，后者直接增厚归母利润，两笔交易财务逻辑分明。文章剖析交易结构、支付方案与决策效率考量，并指出此举踩中AI拉动硅片需求、海外龙头涨价、国产替代提速的三重产业共振窗口。依托“参股卡位—补齐短板—全资整合”路径，有研硅正打造6/8/12英寸全尺寸硅片与材料部件一体化平台，财务底盘稳健，长期成长仍取决于产线爬坡与客户认证落地。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +51,7 @@
         <link>https://www.laoyaoba.com/n/1150866</link>
         <guid>https://www.laoyaoba.com/n/1150866</guid>
         <description>12月3日，QNX与芯驰科技在QNX年度全球开发者大会上宣布推出基于芯驰X10芯片的AI智能座舱解决方案，融合QNX Hypervisor 8.0，助力车规级智能座舱加速量产落地。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1150872</link>
         <guid>https://www.laoyaoba.com/n/1150872</guid>
         <description>前驱体材料市场仍由美欧日韩主导，国产厂商向高k、贵金属前驱体攻坚，验证周期仍是最大约束。三季报显示，前驱体材料行业景气分化。雅克科技前三季度营收67.21亿元、净利8.34亿元，稳居全球存储前驱体第一梯队；南大光电营收21.32亿元、净利增19.44%，前驱体毛利率超60%；中巨芯营收增46.46%。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1150869</link>
         <guid>https://www.laoyaoba.com/n/1150869</guid>
         <description>日产化学拟投约100亿日元在江苏建厂，2030年量产光刻抗反射涂层及多层材料。光刻胶等关键材料日企全球份额超70%，EUV品类接近90%；中国替代在成熟制程爬坡，高端品类仍受配方与认证周期制约。技术壁垒叠加本地化服务，日企这道“最后的优势阵地”能守多久，取决于两条曲线的赛跑。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1150856</link>
         <guid>https://www.laoyaoba.com/n/1150856</guid>
         <description>12月3日，意法半导体表示，已达成收购葡萄牙公司PICadvanced的协议。此举将引入芯片设计与测试方面的专业技术，助力公司满足人工智能数据中心对更高速光连接的需求。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1150853</link>
         <guid>https://www.laoyaoba.com/n/1150853</guid>
         <description>近日，最终序列（上海）科技有限公司获得数千万人民币天使轮融资，投资方包括苏州清智、杭州赤子之腾、东元融科、杭州华方、华樟基金。该公司是一家综合性科技企业，业务覆盖人工智能算法与应用软件开发、智能机器人研发等多个领域。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1150851</link>
         <guid>https://www.laoyaoba.com/n/1150851</guid>
         <description>近日，原地平线销售副总裁李宇加入见微知界（上海）智能科技有限公司，出任联合创始人兼首席商务官（CCO）。李宇曾任华为车BU系统部负责人，在智能驾驶领域积累了产业商业化与战略经营经验。见微知界是一家以世界模型与AI Agent为核心的Physical AI公司。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1150850</link>
         <guid>https://www.laoyaoba.com/n/1150850</guid>
         <description>近日，AI原生应用开发商陶智万象获得数千万人民币天使轮融资，投资方为华为旗下哈勃投资。陶智万象主营人工智能理论与算法软件开发、AI智能体原生应用平台研发，核心产品包括自研自进化引擎EvoAgentX及Howone AI平台。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1150848</link>
         <guid>https://www.laoyaoba.com/n/1150848</guid>
         <description>乐享科技于今年9月完成数亿元Pre-A+轮融资，由苏创投、渝富高质基金、吴中创投、吴中经开创投、卓璞资本等联合投资，光源资本担任独家财务顾问。创业一年半来公司累计完成五轮融资，总金额突破10亿元。乐享科技专注家庭通用小具身机器人研发，核心产品已落地多类B端场景。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1150842</link>
         <guid>https://www.laoyaoba.com/n/1150842</guid>
         <description>上海奇算光启完成超5亿元天使+轮融资，由腾讯战投、红杉资本领投，13家机构跟投；该公司成立于2024年，专注光计算芯片，创始人钟翰森曾牵头“九章”光量子计算原型机研究，其256×256规模光计算芯片已完成流片回片，天使系列轮次累计融资近10亿元。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -107,15 +123,15 @@
         <link>https://www.laoyaoba.com/n/1150832</link>
         <guid>https://www.laoyaoba.com/n/1150832</guid>
         <description>12月3日，高通全球高级副总裁侯明娟在2026数智科技生态大会上演讲，指出2026年是“智能体之年”，6G将成为释放AI经济潜能的关键，高通携手生态伙伴推进验证，目标2029年迈向商用。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
-        <title>京铭动态 | 董事长刘翔受聘上海财经大学MBA/EMBA实践导师</title>
+        <title>京铭资本董事长刘翔受聘上海财经大学MBA/EMBA实践导师</title>
         <link>https://www.laoyaoba.com/n/1150818</link>
         <guid>https://www.laoyaoba.com/n/1150818</guid>
         <description>前   言11月28日，“新质引领·实战育人”——上海财经大学商学院MBA35周年论坛暨实战商学发布会·第十二届整合实践启动仪式·实践导师领航计划启动仪式在上财科技园举行。国家统计局原副局长、上海财经大学校友许宪春，上海财经大学研究生院院长、商学院院长魏航，商学院副院长孙琦，MBA/EMBA项目学术主任蔺楠，及实践导师、校友和师生代表齐聚一堂。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -123,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1150783</link>
         <guid>https://www.laoyaoba.com/n/1150783</guid>
         <description>芯华章以EDA 2.0为目标，将大模型深度应用于形式验证，与中兴微电子联合研发智能SVA生成工具。其智能验证系统实现仿真效率7倍、形式验证效率70倍提升，以AI重构验证生产关系，筑牢国产验证底座。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -131,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1150788</link>
         <guid>https://www.laoyaoba.com/n/1150788</guid>
         <description>本报告覆盖OIO光互连行业全貌，分析产业链各环节格局，给出国产化路径与未来10年增长预期。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -139,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1150774</link>
         <guid>https://www.laoyaoba.com/n/1150774</guid>
         <description>西安中科天塔完成3亿元A轮系列融资，资金将用于新一代星载激光通信终端产线建设及“华山”大模型研发升级，推动企业从软件服务商向“软硬一体型”转型。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
     <item>
@@ -147,23 +163,7 @@
         <link>https://www.laoyaoba.com/n/1150772</link>
         <guid>https://www.laoyaoba.com/n/1150772</guid>
         <description>根据TrendForce集邦咨询最新存储器产业研究，2026年第三季受到Conventional DRAM合约价格上涨带动，整体DRAM产业营收季增24.5%，逾1,926亿美元。其中，北美云端服务供应商（CSP）完成多年期长期协议（LTA）商谈后，普遍积极追加RDIMM订单，成为该季度合约价上涨的主要驱动力。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>中科天塔完成3亿元A++轮融资，用于星载激光通信及大模型研发</title>
-        <link>https://www.laoyaoba.com/n/1150771</link>
-        <guid>https://www.laoyaoba.com/n/1150771</guid>
-        <description>近日，商业卫星管理相关产品研发与产业化企业中科天塔完成3亿元A++轮融资。本轮融资由建信投资领投，中银资产、西安财金、长安汇通、中信建投资本跟投，资金将主要用于新一代星载激光通信终端产线建设及“华山”大模型研发升级。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>上富电技获得战略投资，系汽车辅助驾驶安全服务商</title>
-        <link>https://www.laoyaoba.com/n/1150767</link>
-        <guid>https://www.laoyaoba.com/n/1150767</guid>
-        <description>近日，汽车辅助驾驶安全服务商上富电技获得战略投资，由智元机器人投资。上富电技主营产品包括超声波感应系统、影像监测系统、微波雷达探测系统和先进驾驶辅助系统(ADAS)。</description>
-        <pubDate>Thu, 03 Dec 2026 09:31:02 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:49:58 GMT</pubDate>
     </item>
 
 </channel>
