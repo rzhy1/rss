@@ -4,14 +4,102 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Mon, 07 Dec 2026 23:15:57 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 23:39:09 GMT</lastBuildDate>
+
+    <item>
+        <title>别只盯GPU了！这家芯片公司把RISC-V做成了云端AI算力底座</title>
+        <link>https://www.laoyaoba.com/n/1151422</link>
+        <guid>https://www.laoyaoba.com/n/1151422</guid>
+        <description>奕行智能用四年时间把RISC-V做成云端AI算力底座：首代芯片奕启EvEpoch已量产交付，RISC-V AI超节点集群在运营商机房上线运行，第二代芯片奕腾EvFervo已完成流片。</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>AMD 收购 Robotec.ai 补强机器人仿真技术栈</title>
+        <link>https://www.laoyaoba.com/n/1153004</link>
+        <guid>https://www.laoyaoba.com/n/1153004</guid>
+        <description>AMD 收购波兰华沙机器人仿真软件商 Robotec.ai，交易金额未披露。其核心产品 RoSi 支持数字孪生、物理仿真与硬件在环测试。该交易被视为 AMD 补强机器人能力、应对英伟达竞争的定向收购。</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>美国副总统万斯：政府告诉黄仁勋他未受调查</title>
+        <link>https://www.laoyaoba.com/n/1153003</link>
+        <guid>https://www.laoyaoba.com/n/1153003</guid>
+        <description>美国副总统万斯7日表示，美国政府告诉芯片巨擘英伟达执行长黄仁勋他并未受到调查；他表示，针对英伟达的公开听证会引发外界对先进半导体的合理疑虑，鼓励国会非常认真地看待强化出口管制一事。</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>韩国工程院警讯：韩半导体优势仅剩两三年 中国追击逼近临界点</title>
+        <link>https://www.laoyaoba.com/n/1153002</link>
+        <guid>https://www.laoyaoba.com/n/1153002</guid>
+        <description>韩国国家工程院（NAEK）半导体特别委员会最新研究指出，韩国半导体维持技术领先的黄金窗口期仅剩两至三年（2027至2029年）；韩中NAND技术差距已缩减至一年以内，DRAM差距缩至两到三年，若应对迟缓，三星与SK海力士DRAM合计市占率2028年可能跌破半数。</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>卡塔尔不去了！荷兰贸易部长改赴华盛顿 力阻美国扩大管制ASML</title>
+        <link>https://www.laoyaoba.com/n/1153001</link>
+        <guid>https://www.laoyaoba.com/n/1153001</guid>
+        <description>据外媒报道，荷兰贸易部长斯约兹马将不随团赴卡塔尔进行国是访问，改赴华盛顿游说，力阻美国国会推进《硬件技术管制多边协调法案》（MATCH Act）；法案若通过，阿斯麦对中国出口芯片设备及提供维修服务都可能面临更严格的限制。</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>剑指端侧AI！韩媒：三星zNAND-O改采有机基板 存储器成本降至六分之一</title>
+        <link>https://www.laoyaoba.com/n/1153000</link>
+        <guid>https://www.laoyaoba.com/n/1153000</guid>
+        <description>韩媒报道，三星电子将在面向端侧AI的高带宽闪存zNAND-O中采用有机基板，取代成本高昂的硅中介层；内部模拟显示，zNAND-O+DRAM混合系统运行ChatGPT的Token生成速度与纯DRAM系统基本相当，存储器成本降至六分之一，首批目标为PC和工作站，计划2028年送样、最早2029年量产。</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【数码】恒科指数换血，瑞声科技回归：AI时代核心资产的价值重估</title>
+        <link>https://www.laoyaoba.com/n/1152739</link>
+        <guid>https://www.laoyaoba.com/n/1152739</guid>
+        <description>1. 恒科指数换血，瑞声科技回归：AI时代核心资产的价值重估；2. 逆势暴涨132.6%，联发科座舱芯片加速突围主流汽车市场；3. 君正G32S10x：集成0.5T算力的AI-MCU，重构端侧感知与控制；4. 一个烧光1054亿，一个合股1:150：两家网红造车公司的退市倒计时；5. 遭网络攻击，LG新能源全球工厂停产</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【IC】台积电先进制程出海提速 魏哲家：每次与特朗普会面都额外花费1000亿美元</title>
+        <link>https://www.laoyaoba.com/n/1152738</link>
+        <guid>https://www.laoyaoba.com/n/1152738</guid>
+        <description>1. 台积电先进制程出海提速 魏哲家：每次与特朗普会面都额外花费1000亿美元；2. 尼康新款光刻机将采用美国Deca自适应图案化技术；3. SIA：10月全球半导体销售额环比增长5.9%至1827亿美元，连续20个月同比增长；4. 特朗普：台积电将在美生产全球首批1.4纳米芯片；5. 无视美国制裁！1.08亿美元英伟达GPU流入俄罗斯</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【概念股】先导科技集团全产业链协同赋能，元创精密MFC产品成功实现国产化批量交付</title>
+        <link>https://www.laoyaoba.com/n/1152737</link>
+        <guid>https://www.laoyaoba.com/n/1152737</guid>
+        <description>1. 先导科技集团全产业链协同赋能，元创精密MFC产品成功实现国产化批量交付；2. CoreWeave获得34.5亿美元贷款；3. 矽佳科技启动上市辅导 拟登陆北交所；4. 贝斯特登陆港交所 募资聚焦产能扩张与研发中心建设；5. 江苏国泰拟终止数据中心募投项目，合计2.1亿元募集资金拟永久补充流动资金；6. 东安动力发布公告：董事长陈笠宝因工作变动离任杨宝全拟被提名为董事长人选</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【本土】芯旺微电子光雨量传感器芯片荣获2026铃轩奖前瞻优秀奖</title>
+        <link>https://www.laoyaoba.com/n/1152736</link>
+        <guid>https://www.laoyaoba.com/n/1152736</guid>
+        <description>1. 芯旺微电子光雨量传感器芯片荣获2026铃轩奖前瞻优秀奖；2. 【产业资本快讯】快意电梯拟4.68亿元控股江木智能 跨界布局光通信检测赛道；3. VLAI未来动力连续完成三轮天使融资，专注具身智能核心零部件；4. 鲁欧智造完成A++轮融资，中芯聚源与中车资本联合领投；5. 零差云控完成数亿元C++++轮融资，专注机器人核心部件开发</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【头条】豪威集团84.29亿元收购镭芯光电，剑指下一代CPO光互联</title>
+        <link>https://www.laoyaoba.com/n/1152733</link>
+        <guid>https://www.laoyaoba.com/n/1152733</guid>
+        <description>1. 豪威集团84.29亿元收购镭芯光电，剑指下一代CPO光互联；2. 别只盯GPU了！这家芯片公司把RISC-V做成了云端AI算力底座；3. 21篇ISSCC论文背后的并购：艾为电子1.07亿元控股中科大系创业公司乘翎微；4. 三星电子放弃SiC/GaN功率半导体市场，CSS团队核心高管悉数离任；5. 95岁张忠谋获香港科技大学荣誉博士，附致辞全文：运气之外，是学习、思考与诚信；6. 韩国工程院警讯：韩半导体优势仅剩两三年 中国追击逼近临界点；7. AMD 收购 Robo…</description>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
+    </item>
 
     <item>
         <title>日联科技拟斥资9.33亿元收购菲莱测试99.83%股权 拓展半导体测试赛道 尚需监管审核注册</title>
         <link>https://www.laoyaoba.com/n/1152995</link>
         <guid>https://www.laoyaoba.com/n/1152995</guid>
         <description>2026年12月，日联科技披露国泰海通证券出具的发行股份、可转换公司债券及支付现金购买资产并募集配套资金之独立财务顾问报告。本次交易拟作价9.33亿元收购上海菲莱测试99.83%股权，配套募资不超3.06亿元，交易不构成重组上市，符合各项监管法规要求。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1152996</link>
         <guid>https://www.laoyaoba.com/n/1152996</guid>
         <description>2026年11月11日，长电科技披露申万宏源承销保荐出具的向特定对象发行A股股票并在主板上市的发行保荐书。本次公司拟发行不超1.28亿股，募资不超65亿元投向先进封装等领域，已获国务院国资委批复及股东会审议通过，保荐机构认为其符合发行条件并同意推荐。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1152997</link>
         <guid>https://www.laoyaoba.com/n/1152997</guid>
         <description>国瓷材料(300285.SZ)12月7日在投资者互动平台回应投资者提问时表示，受下游需求回暖及汽车电子、AI服务器等新兴领域需求快速增长带动，MLCC介质粉体需求增加，公司正积极把握增量、提价机会。公司已于2026年11月20日披露投建MLCC用电子陶瓷材料产业化项目，拟新增年产5000吨高端产能。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1152998</link>
         <guid>https://www.laoyaoba.com/n/1152998</guid>
         <description>12月7日，粤芯半导体(301660.SZ)在投资者互动平台回应投资者提问，披露公司共规划建设三座12英寸晶圆代工厂，合计规划产能12万片/月，其中第一工厂已于2023年第三季度达产，第二工厂计划2026年第四季度达产，第三工厂预计2029年达产，公司正按计划推进IPO募投项目实施。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1152999</link>
         <guid>https://www.laoyaoba.com/n/1152999</guid>
         <description>2026年12月8日，中际旭创发布《关于回购股份注销完成暨股份变动公告》。本次注销回购股份数量为5,653,063股，占注销前公司总股本的0.48%，涉及回购注销金额499,724.68万元。注销事宜已于2026年12月4日生效，完成后公司总股本由1,177,909,641股减少至1,172,256,578股。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1152868</link>
         <guid>https://www.laoyaoba.com/n/1152868</guid>
         <description>12月7日，特斯拉向美国SEC提交8-K文件，宣布与SpaceX终止潜在业务合并谈判，原因是双方未能就包括估值在内的交易条款达成一致，特斯拉特别委员会解散、顾问聘用终止。这场合计市值约3.4万亿美元、有望成为史上最大并购的交易就此告吹，特斯拉盘前一度跌超10%。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1152861</link>
         <guid>https://www.laoyaoba.com/n/1152861</guid>
         <description>奥特曼表态，支持美国政府加强对人工智能企业密码学研究的监管。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1152859</link>
         <guid>https://www.laoyaoba.com/n/1152859</guid>
         <description>豪威集团拟以84.29亿元现金收购镭芯光电99.1671%股份，公告后股价遇挫并收到上交所问询函。文章认为，市场情绪掩盖了三重支撑：交易对价20%与三年累计42.46亿元业绩对赌挂钩，风险敞口留给交易对方；镭芯光电在手订单充足，已获头部客户不可撤销长期供货协议，自建InP产线保障交付；CW激光器芯片是硅光模块“心脏”，市场规模有望五年内增至百亿美元量级。管理层已启动回购，价格分歧终将由订单兑付裁决。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
     <item>
@@ -75,95 +163,7 @@
         <link>https://www.laoyaoba.com/n/1152792</link>
         <guid>https://www.laoyaoba.com/n/1152792</guid>
         <description>计划于2028年开始生产。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>东南大学张久洋团队在液态金属-半导体界面与柔性拓扑电路研究方面取得重要进展</title>
-        <link>https://www.laoyaoba.com/n/1152777</link>
-        <guid>https://www.laoyaoba.com/n/1152777</guid>
-        <description>【东大新闻网10月14日电】（通讯员 韦江丽）近日，东南大学化学化工学院、无锡校区张久洋教授团队在国际知名期刊《Nature Communications》（《自然-通讯》）上发表了题为《Regulated liquid metal via semiconductor valve toward highly stretchable topological circuits》（通过半导体阀调控液态金属以实现高拉伸拓扑电路）的研究论文。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>中国科学院苏州纳米所张兴旺等合作AFM: 全范德华非局域超表面光电探测器实现中红外多维感知</title>
-        <link>https://www.laoyaoba.com/n/1152775</link>
-        <guid>https://www.laoyaoba.com/n/1152775</guid>
-        <description>分辨光的波长、偏振和强度等多维信息，是分子光谱、遥感、自主导航和生物医学诊断等应用的基础。尤其是在被称为分子指纹区的中红外波段，光的多维感知对识别化学、生物和热特征具有重要意义。然而，传统中红外传感架构通常依赖体积庞大的探测器组件与分立宏观光学元件，如单色仪、偏振滤光片和旋转波片。这类复杂光电组件不仅带来插入损耗和对准难题，也成为片上系统小型化的根本瓶颈。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>华中科技大学光电信息学院MODS团队在单片光电一体化集成图像传感器领域取得进展</title>
-        <link>https://www.laoyaoba.com/n/1152774</link>
-        <guid>https://www.laoyaoba.com/n/1152774</guid>
-        <description>12月2日，华中科技大学光学与电子信息学院、武汉光电国家研究中心MODS团队联合同济大学程鑫彬教授团队，在《Advanced Photonics》在线发表单片光电一体化集成图像传感器研究成果。团队提出了单片光电一体化集成架构（MOEI），跳过传统键合或贴合，直接在量子点成像芯片上制备超表面，实现超表面与量子点图像传感器的单片光电集成。利用近场Mie共振大幅提升量子点图像传感器的宽波段光电响应与成像画质，实现成像级芯片完整验证，探索了平面光学与成像芯片一体化集成的新路线。论文共同通讯作者为唐江教授</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>祝贺！西电李龙教授当选2027年度IEEE Fellow！</title>
-        <link>https://www.laoyaoba.com/n/1152773</link>
-        <guid>https://www.laoyaoba.com/n/1152773</guid>
-        <description>近日，IEEE公布了2027年度IEEE会士（Fellow）名单，我室（雷达探测感知全国重点实验室）李龙教授凭借对电磁超表面的多维调控及无线信息与能量同传应用的贡献成功入选。至此，西安电子科技大学电磁场学科共有2位教授入选IEEE Fellow。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>西电8项成果牵头获批2026年度中国通信学会科学技术奖</title>
-        <link>https://www.laoyaoba.com/n/1152771</link>
-        <guid>https://www.laoyaoba.com/n/1152771</guid>
-        <description>2026年12月5日</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>哈工大（深圳）光明科技产业创新院揭牌</title>
-        <link>https://www.laoyaoba.com/n/1152758</link>
-        <guid>https://www.laoyaoba.com/n/1152758</guid>
-        <description>12月3日，由深圳市人民政府主办的光明科学城论坛·2026在深圳光明天安云谷国际会议中心启幕，在全体会议上，哈尔滨工业大学（深圳）光明科技产业创新院（以下简称“创新院”）揭牌。创新院依托哈工大“一校三区”创新优势，集聚校内原创成果落地转化，着力打造哈工大光明科技产业创新圈，推动科技创新与产业创新深度融合，为大湾区综合性国家科学中心建设注入校地协同新动能。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>特斯拉与SpaceX终止合并谈判，未能就估值等交易条款达成一致</title>
-        <link>https://www.laoyaoba.com/n/1152753</link>
-        <guid>https://www.laoyaoba.com/n/1152753</guid>
-        <description>终止。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>中国科学院半导体研究所原副所长陈弘达被开除党籍</title>
-        <link>https://www.laoyaoba.com/n/1152748</link>
-        <guid>https://www.laoyaoba.com/n/1152748</guid>
-        <description>立案审查调查。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【技术帖】当AI学会“调音”：awinicSKTune®​ 神仙算法 - AI调音助手到底能做什么？</title>
-        <link>https://www.laoyaoba.com/n/1152731</link>
-        <guid>https://www.laoyaoba.com/n/1152731</guid>
-        <description>艾为 awinicSKTune® 神仙算法 - AI调音助手来了！长久以来的声学调音门槛，就此被打破。从此不再依靠赌经验，也不再需要无限试错。作为全天候待命的专属搭档，它能助你轻松调出理想声音，让好音质告别“可遇不可求”。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>轻量级TSN端侧芯片新品亮相，成都华微协办“枫林论坛”共话TSN产品研制与生态协同</title>
-        <link>https://www.laoyaoba.com/n/1152716</link>
-        <guid>https://www.laoyaoba.com/n/1152716</guid>
-        <description>轻量级TSN端侧芯片新品亮相，成都华微协办“枫林论坛”共话TSN产品研制与生态协同</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>天数智芯：以自主通用GPU突破，筑牢AI时代全场景算力底座</title>
-        <link>https://www.laoyaoba.com/n/1152524</link>
-        <guid>https://www.laoyaoba.com/n/1152524</guid>
-        <description>天数智芯作为国内领先的通用GPU芯片及AI算力解决方案提供商，致力于开发自主创新、国际领先的通用GPU产品，探索通用GPU赶超发展道路，加快建设自主产业生态，为我国经济社会高质量发展提供坚实算力底座。坚持以客户为中心，天数智芯已为超30个行业、380家优质客户提供高效率、可预期、可持续的高质量算力，在各行各业落地部署1000+次，商业化规模持续扩大，在国产通用GPU阵营中形成了日益凸显的行业影响力。</description>
-        <pubDate>Mon, 07 Dec 2026 23:15:57 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:39:09 GMT</pubDate>
     </item>
 
 </channel>
