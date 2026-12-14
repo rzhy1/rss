@@ -4,14 +4,54 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Mon, 14 Dec 2026 11:15:49 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 11:30:51 GMT</lastBuildDate>
+
+    <item>
+        <title>首位中国大陆得主！刘明院士获2026年度伊贝尔斯奖</title>
+        <link>https://www.laoyaoba.com/n/1156139</link>
+        <guid>https://www.laoyaoba.com/n/1156139</guid>
+        <description>编者按：日前，铭芯启睿发起人、复旦大学集成电路与微纳电子创新学院院长刘明院士获得由国际电气与电子工程师协会电子器件学会颁发的2026年度伊贝尔斯奖，由此成为该奖项历史上第二位女性得主，也是首位获此殊荣的中国大陆学者。</description>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>天数智芯承办人工智能赋能新型工业化闵行专场对接会</title>
+        <link>https://www.laoyaoba.com/n/1156123</link>
+        <guid>https://www.laoyaoba.com/n/1156123</guid>
+        <description>12月5日，“数智强基・工业焕新”人工智能赋能新型工业化闵行专场对接会在天数智芯举行。由上海市工商联数字经济商会、闵行区工商联联合主办，天数智芯承办，近30名政企代表共探国产算力赋能新型工业化新路径。</description>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>华中科技大学毕晓君教授团队在集成电路设计顶级期刊JSSC发表基于判决反馈均衡的高灵敏度高速光接收机研究成果</title>
+        <link>https://www.laoyaoba.com/n/1156136</link>
+        <guid>https://www.laoyaoba.com/n/1156136</guid>
+        <description>近日，我院毕晓君教授团队在固态电路领域国际顶级学术期刊《IEEE固态电路杂志》《IEEE Journal of Solid-State Circuits》（JSSC）发表了硅基高灵敏度高速光接收机研究成果。团队将光电探测器与CMOS接收电路集成于同一芯片，通过新型低噪声前端与高速判决反馈均衡器的协同设计，实现了低至6.3 pA/√Hz的输入等效噪声电流密度，在60 Gb/s PAM-4模式下实现了−10.6 dBm的接收灵敏度。</description>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>中国科学院高性能二维p型晶体管研究取得进展</title>
+        <link>https://www.laoyaoba.com/n/1156134</link>
+        <guid>https://www.laoyaoba.com/n/1156134</guid>
+        <description>二维半导体凭借表面无悬键、原子级厚度下能保持高载流子迁移率等特点，成为解决传统晶体管短沟道效应的重要候选材料。典型p型二维半导体普遍存在本征载流子浓度低的问题，限制了晶体管器件性能的提升。传统元素掺杂方法在三维半导体中得到广泛应用，但二维材料的原子级厚度限制了掺杂原子的引入空间，基于浮栅、电解质栅等方式的静电掺杂为提高二维半导体载流子浓度提供了新的途径。因此，如何有效提升二维p型半导体的空穴浓度，已成为发展高性能p型二维晶体管亟待解决的关键难题。</description>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>祝贺！东南大学电子学院新增2位IEEE Fellow！</title>
+        <link>https://www.laoyaoba.com/n/1156132</link>
+        <guid>https://www.laoyaoba.com/n/1156132</guid>
+        <description>近日，2027年度国际电气与电子工程师协会Fellow名单正式发布，全球共有370人当选，其中来自中国大陆的专家学者80人。</description>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
+    </item>
 
     <item>
         <title>炬芯携手艾聆深化合作，端侧AI芯片落地三大个人硬件形态</title>
         <link>https://www.laoyaoba.com/n/1156047</link>
         <guid>https://www.laoyaoba.com/n/1156047</guid>
         <description>炬芯科技与艾聆科技深化战略合作，聚焦AI Note便携录音、Always-On可穿戴记忆硬件、Personal Agent随身智能助手三大形态，依托ATS3085S4等端侧AI芯片平台加速个人AI硬件规模化应用。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1156092</link>
         <guid>https://www.laoyaoba.com/n/1156092</guid>
         <description>近日，AI生命科学前沿数据实验室Tacit Labs获得4800万美元A轮融资。本轮融资由Andreessen Horowitz-a16z、Sequoia Capital红杉联合领投，Zetta Venture Partners、Entrepreneurs First、Basecase、Otherwise参投。Tacit Labs专注将药物研发中的专家经验转化为大模型训练评测环境，长期目标支撑"零人药企"。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1156090</link>
         <guid>https://www.laoyaoba.com/n/1156090</guid>
         <description>近日，Physical AI基础层技术提供商ZaiNar获得1.9亿美元A+轮融资，由IfMagic Ventures、Steve Jurvetson联合领投，Open Doors、General Innovation、Alpana、Wisdom Ventures参投。ZaiNar依托专利信号处理技术实现高精度定位，产品已应用于多领域。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1156086</link>
         <guid>https://www.laoyaoba.com/n/1156086</guid>
         <description>本期周报覆盖2026年12月5日-12月12日中美芯片管制动态，解读立法进展、执法动作及产业端影响。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1156084</link>
         <guid>https://www.laoyaoba.com/n/1156084</guid>
         <description>英国最高法院全体法官一致裁定，撤销上诉法院要求苹果向Optis支付的5.02亿美元标准必要专利FRAND许可费判赔，案件发回高等法院重新核算。判决认定谷歌许可协议折算单台费率畸高，不能作为可靠可比证据，并明确当多项费率均符合FRAND时应取区间中位值而非偏向专利权人；同时推翻此前不考虑时效的裁判思路，要求核算历史销售许可费时纳入诉讼时效规则。该判决否定了选用不合适可比协议的做法，为全球SEP许可谈判与后续FRAND纠纷提供了重要指引。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1156082</link>
         <guid>https://www.laoyaoba.com/n/1156082</guid>
         <description>本报告梳理后量子密码行业发展现状、产业链格局与未来趋势，研判国密抗量子标准落地后的产业机遇。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1156073</link>
         <guid>https://www.laoyaoba.com/n/1156073</guid>
         <description>本报告梳理共模与EMI滤波器件行业格局，研判双引擎驱动下国产替代机遇与技术演进路径。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1156014</link>
         <guid>https://www.laoyaoba.com/n/1156014</guid>
         <description>12月11日，武汉天马微电子有限公司举行2026年技术工人薪酬激励集体协商，协商确定上调L4至L6岗位补贴，2026年奖金按1.0倍足额发放，统一L1至L6职级通道，月度优秀员工比例由3%提至5%，约300名机台维保职工每人每月增发50元福利。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1156060</link>
         <guid>https://www.laoyaoba.com/n/1156060</guid>
         <description>沐曦股份 MACA 开源年会 2026 将于12月26日13:30在北京脑科学中心B座2层路演厅举行，以「开源有曦」为主题，设与曦同行、开源新声、聚源共建三个环节。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1156064</link>
         <guid>https://www.laoyaoba.com/n/1156064</guid>
         <description>12月12日，2026昇腾开源软件大会在北京举办。华为副总裁张熙伟表示，昇腾将加速原生创新，提升软件生态易用性，支撑下一代10T级模型预训练。目前CANN开源代码量超3500万行，外部开发者贡献占比超50%；昇腾完成PyTorch原生深度适配，API覆盖率达95%以上，并与90余个开源社区开展原生共建。大会还展示了多层开放编程体系及Triton、TileLang原生适配，以及与Kimi、MiniMax等厂商的芯模协同成果，推动AI在金融、健康、电力等行业规模化落地。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1156055</link>
         <guid>https://www.laoyaoba.com/n/1156055</guid>
         <description>首届开源英才冬令营由中国光华科技基金会、上海人工智能实验室、上海交通大学与沐曦股份联合主办，2027年1月23日至27日在上海交通大学闵行校区举行，约40个名额，聚焦科学模型与科研Agent实践。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1156053</link>
         <guid>https://www.laoyaoba.com/n/1156053</guid>
         <description>12月7日，沐曦股份与中电金信在上海西岸智塔举行战略合作签约暨AI金融产业创新中心揭牌仪式。双方将围绕国产化算力生态共建、软硬件全链路协同开展深度合作，推动AI在金融核心业务场景落地。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1156048</link>
         <guid>https://www.laoyaoba.com/n/1156048</guid>
         <description>2027半导体投资年会蓄势待发</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1156049</link>
         <guid>https://www.laoyaoba.com/n/1156049</guid>
         <description>芯海科技以PQC构建AI时代安全MCU底座：端侧CS32G52X集成硬件级后量子密码引擎，车规K7系列CS32K776已完成国密、国际及后量子算法适配，并向“六张网”可信时空安全底座延伸。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
     <item>
@@ -123,47 +163,7 @@
         <link>https://www.laoyaoba.com/n/1156040</link>
         <guid>https://www.laoyaoba.com/n/1156040</guid>
         <description>报告梳理PCIe Switch与Retimer产业格局，解读技术演进路径与国产替代时间窗口。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>构建全栈存储IP护城河 忆芯科技以高质量专利引擎赋能高性能SSD主控芯片自主创新</title>
-        <link>https://www.laoyaoba.com/n/1156037</link>
-        <guid>https://www.laoyaoba.com/n/1156037</guid>
-        <description>忆芯科技成立于2015年底，是国内较早投身高性能PCIe SSD主控芯片研发的领军企业之一。经过11年的深耕细作，公司已成长为国内领先的高端PCIe SSD主控芯片和成品盘供应商，业务全面覆盖消费级、工业级与企业级市场，为国产企业级存储及各行业信息化建设提供高质量的芯片级底层支持。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>Pact获得A轮融资，系金融科技基础设施提供商</title>
-        <link>https://www.laoyaoba.com/n/1156028</link>
-        <guid>https://www.laoyaoba.com/n/1156028</guid>
-        <description>近日，金融科技基础设施提供商Pact获得A轮融资，投资方包括Anagram、Maven 11 Capital、Theia、Sigil Fund。Pact面向成熟金融科技公司提供稳定币信贷、嵌入式钱包与Visa消费卡打包的B2B栈，底层协议部署于Aptos公链。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>X Pay获得300万美元战略投资，系AI智能体与API支付层服务商</title>
-        <link>https://www.laoyaoba.com/n/1156026</link>
-        <guid>https://www.laoyaoba.com/n/1156026</guid>
-        <description>X Pay是一家AI智能体与API的支付层服务商，近日获得300万美元战略投资。本轮融资由大华创投、Everwood Capital联合领投，多家投资机构参投。X Pay基于开放的x402标准搭建支付网关，支持以USDC完成链上结算，无需注册账号、API密钥或人工审批。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【产业资本快讯】轻舟智航两位副总裁李燚博、赵刚离职</title>
-        <link>https://www.laoyaoba.com/n/1156024</link>
-        <guid>https://www.laoyaoba.com/n/1156024</guid>
-        <description>智能驾驶供应商轻舟智航近期经历人员调整，副总裁兼L4业务线总经理李燚博、负责商务生态合作及出海落地的副总裁赵刚相继离职。此轮调整始于2026年七八月份，年底进一步扩大，涉及北京、苏州两地，工程、算法等核心研发部门均受波及。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>深耕集成电路测试，矽佳半导体以多槽独立架构攻坚大功率老化设备</title>
-        <link>https://www.laoyaoba.com/n/1156018</link>
-        <guid>https://www.laoyaoba.com/n/1156018</guid>
-        <description>矽佳半导体科技（江苏）股份有限公司成立于2019年1月，坐落于镇江国家级高新区半导体产业园，是国内领先梯队的独立第三方集成电路测试企业。矽佳半导体深耕集成电路产业核心生产配套领域，聚焦现代化专业生产服务赛道，专注集成电路品质检测保障，为客户提供综合性集成电路测试服务及定制化整体解决方案。</description>
-        <pubDate>Mon, 14 Dec 2026 11:15:49 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:30:51 GMT</pubDate>
     </item>
 
 </channel>
