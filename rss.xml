@@ -4,14 +4,46 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Thu, 17 Dec 2026 08:30:50 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:45:52 GMT</lastBuildDate>
+
+    <item>
+        <title>兆易创新重磅发布GD32 MCU开发平台 构建芯片‑工具‑生态‑安全一体化技术底座</title>
+        <link>https://www.laoyaoba.com/n/1157527</link>
+        <guid>https://www.laoyaoba.com/n/1157527</guid>
+        <description>12月17日，兆易创新在GD32生态开发者峰会上正式发布GD32 MCU开发平台。该平台以自研GD32 DevSuite为核心工具底座，整合GD32 Embedded AI、Embedded AutoML等端侧AI原生工具及GD-Link硬件调试烧录工具矩阵，并依托MCP开放协议兼容主流AI客户端，实现从选型、配置、建模到烧录调试、板级验证的全流程闭环。平台还构建了覆盖工业、能源、汽车等场景的梯度产品矩阵与开放生态，推动物理AI从仿真代码真正落地到物理终端设备。</description>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Comify获得A轮融资，专注AI客户互动领域</title>
+        <link>https://www.laoyaoba.com/n/1157525</link>
+        <guid>https://www.laoyaoba.com/n/1157525</guid>
+        <description>近日，AI客户互动平台Comify获得A轮融资，由Lenskart投资。Comify以每位客户配备独立AI智能体为核心架构，产品覆盖多消息渠道，可帮助零售品牌优化客户留存与复购，上线首年已服务5000万终端用户。</description>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>兆易创新GD32生态开发者峰会圆满举行</title>
+        <link>https://www.laoyaoba.com/n/1157524</link>
+        <guid>https://www.laoyaoba.com/n/1157524</guid>
+        <description>2026年12月17日，兆易创新GD32生态开发者峰会在深圳举办，以“让创芯相逢，Converge to Create”为主题。峰会正式发布GD32 MCU开发平台，以自研GD32 DevSuite为核心工具底座，连接AI应用与真实硬件，形成感知、决策、执行的软硬闭环。Arm、RT-Thread、LVGL等伙伴分享了工具链标准化与嵌入式GUI生态协同成果，物联网、机器人/工业控制、数字能源三大分论坛同步举行，并揭晓“创芯先锋·优秀开发者”奖项，表彰生态建设中的杰出开发者。</description>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>水巷科技完成数千万元种子轮融资，系物理AI数据基础设施服务商</title>
+        <link>https://www.laoyaoba.com/n/1157522</link>
+        <guid>https://www.laoyaoba.com/n/1157522</guid>
+        <description>近日，水巷科技完成数千万元种子轮融资，投资方包括国家具身智能中试基地持股平台管理人相关基金、他山科技、斯年智驾、墨奇智能、松延动力及墨现科技。水巷科技是物理AI数据基础设施服务商，提供物理AI模型开箱即训的数据产品。</description>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
+    </item>
 
     <item>
         <title>Coinflow Labs获4200万美元战略投资，系Web3跨链支付基础设施提供商</title>
         <link>https://www.laoyaoba.com/n/1157520</link>
         <guid>https://www.laoyaoba.com/n/1157520</guid>
         <description>近日，Web3跨链支付基础设施解决方案提供商Coinflow Labs获得4200万美元战略投资，本轮融资由HSG领投，Cohen Private Ventures、Lightspeed Faction参投。Coinflow Labs致力于搭建传统银行基础设施与区块链技术的桥梁，为Web3公司提供传统支付接入服务。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +51,7 @@
         <link>https://www.laoyaoba.com/n/1157518</link>
         <guid>https://www.laoyaoba.com/n/1157518</guid>
         <description>近日，潜界科技完成数亿元人民币天使轮融资，投资方包括祥峰投资、线性资本、源码律动等一线机构。潜界科技是一家UTAM具身全模态世界模型提供商，打通视频、语言、机器人状态、动作与触觉等多模态数据的采集、清洗、标注、训练等链路。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1157517</link>
         <guid>https://www.laoyaoba.com/n/1157517</guid>
         <description>近日，国际物流AI服务商OliveLabs获得种子轮融资，投资方为Kakao Ventures、Bass Ventures。公司面向国际货运代理行业研发自主AI工作体Olive，可自主完成单证处理等多项运营工作，助力货代企业释放人力、提升单票处理效率。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1157515</link>
         <guid>https://www.laoyaoba.com/n/1157515</guid>
         <description>报告详解数字电源与多相控制器行业格局、产业链、发展趋势，梳理海内外重点厂商布局，研判国产替代机遇。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1157507</link>
         <guid>https://www.laoyaoba.com/n/1157507</guid>
         <description>英韧科技推出PCIe 6.0企业级SSD主控YRS968，以深度并行流水线与FTL硬件加速实现2000万IOPS，覆盖SATA至PCIe 6.0、CXL全谱系主控，竞逐IC风云榜年度技术突破奖。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1157511</link>
         <guid>https://www.laoyaoba.com/n/1157511</guid>
         <description>当地时间12月15日，美国总统特朗普表示美国愿向中国出口更多芯片，但仅限“非顶级芯片”。本文分析指出，该表态实质并非自由贸易，而是“供给依赖”策略：通过持续供应刚好够用的芯片，换取中国不全力自研，与国会鹰派的全面脱钩主张相比，属于“分层锁定”路线。后续演变可重点观察三大信号：BIS是否为H200发放许可、英伟达四款合规芯片何时恢复对华发货、2027财年NDAA中半导体相关条款如何调整。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1157503</link>
         <guid>https://www.laoyaoba.com/n/1157503</guid>
         <description>必易微以可编程内置霍尔单相全波无刷直流散热微特电机驱动芯片KP90371X竞逐第八届IC风云榜年度技术突破奖，产品累计出货突破250万颗。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1157489</link>
         <guid>https://www.laoyaoba.com/n/1157489</guid>
         <description>安凯微电子以AI眼镜专用SoC芯片KM02G打造AnyCloud39AV200解决方案，一芯贯通视觉全链路并完成规模量产验证，竞逐第八届IC风云榜年度最佳解决方案奖。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1157504</link>
         <guid>https://www.laoyaoba.com/n/1157504</guid>
         <description>在售价3699美元的Vision Pro头显推出不到三年之际，苹果公司正缩减其销售规模。调查显示，在苹果美国零售店中，已有99%的门店不再支持通过在线订购并到店自提Vision Pro。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1157495</link>
         <guid>https://www.laoyaoba.com/n/1157495</guid>
         <description>沐曦股份曦景S600超节点支持单机柜16卡、64卡、128卡灵活配置，并以自研MetaXLink与MXMACA支撑千卡万卡集群，已在联通临港智算中心规模化部署。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1157500</link>
         <guid>https://www.laoyaoba.com/n/1157500</guid>
         <description>存储芯片普涨行情进入新阶段：华强北现货普遍回落，512Gb TLC晶圆单周大跌20.46%；11月NAND合约价23个月来首次下跌，DRAM涨幅收窄，终端加速去库存。股价业绩背离下，长鑫科技抛出最高50亿元回购创科创板纪录，朱一明再增持兆易创新，至少7家存储公司回购近36亿元。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1157499</link>
         <guid>https://www.laoyaoba.com/n/1157499</guid>
         <description>12月14日，美国总统特朗普在佛罗里达州就芯片出口管制表态，倾向放松对华管制。他称美政界存在禁售与售芯获利两派，自己支持自由市场，理由是不卖芯片中国也会很快造出好芯片，但也认为让中国依赖美芯对美国有一定好处。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1157497</link>
         <guid>https://www.laoyaoba.com/n/1157497</guid>
         <description>本报告聚焦网络处理器NPU与流量卸载赛道，解析产业链格局、技术趋势及国产替代路径，披露核心市场规模数据。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1157493</link>
         <guid>https://www.laoyaoba.com/n/1157493</guid>
         <description>美东时间12月16日，美国众议院就FY2027《国防授权法案》（NDAA）表决，以205票赞成、216票反对未能通过，受阻主因是两党在国防开支及对伊朗军事行动等问题上的分歧。文章梳理了三条后续推进路径：参议院先行通过自身版本、两党协商推出精简版NDAA、或推迟至新一届国会重新立法。MATCH、Chip Security等对华芯片管制条款前景存在变数，相关诉求或转向独立立法，也可能通过BIS行政规则先行推进，需持续关注参议院文本及精简版法案动向。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -123,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1157488</link>
         <guid>https://www.laoyaoba.com/n/1157488</guid>
         <description>意法半导体收购法国Almae Technologies的InP激光器技术与产能，并与AWS达成第二项数十亿美元级协议供应CW激光器，并推出整合InP、硅光、BiCMOS与eNVM的ST Lumiere平台。在CPO市场剑指390亿美元、巨头争相锁定光源产能之际，光互连光源环节迎来新玩家。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
     <item>
@@ -131,39 +163,7 @@
         <link>https://www.laoyaoba.com/n/1157485</link>
         <guid>https://www.laoyaoba.com/n/1157485</guid>
         <description>中星微成立于1999年，承担星光中国芯工程，突破芯片设计15大核心技术。其星光五号XPU芯片实现单芯片运行DeepSeek大模型，牵头制定的SVAC国标被纳入国际标准IEEE 3122-2025。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>Western获得8000万美元A轮融资，系运动部件制造商</title>
-        <link>https://www.laoyaoba.com/n/1157484</link>
-        <guid>https://www.laoyaoba.com/n/1157484</guid>
-        <description>近日，运动部件制造商Western获得8000万美元A轮融资。本轮融资由Andreessen Horowitz-a16z、Lightspeed Venture Partners光速全球联合领投，Valor Equity Partners、StepStone Group等多家机构参投。公司专注自研并量产无人机无刷电机与机器人一体化执行器，面向自主飞行器、人形机器人赛道。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>声动座舱芯启未来，傅里叶半导体以感知智能芯片破局车规音频赛道</title>
-        <link>https://www.laoyaoba.com/n/1157482</link>
-        <guid>https://www.laoyaoba.com/n/1157482</guid>
-        <description>傅里叶半导体成立于2016年，是国内领先的感知智能芯片提供商，2026年3月登陆港交所主板。其车规级音频功放FS5024E实现国产化突破，已获多家新能源车企认可，量产车型覆盖一汽、广汽、奇瑞等。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【产业资本快讯】中兴通讯获长鑫科技26.44亿港元H股认购 加码算力研发</title>
-        <link>https://www.laoyaoba.com/n/1157479</link>
-        <guid>https://www.laoyaoba.com/n/1157479</guid>
-        <description>12月16日，中兴通讯发布公告，与长鑫科技全资子公司长鑫存储技术（香港）有限公司签署H股认购协议。长鑫香港拟以每股17.87港元认购中兴通讯约1.48亿股新H股，总金额约26.44亿港元。本次募资将全部用于算力产品研发，引入存储产业背景投资者将强化产业链协同，助力中兴“连接+算力”战略落地。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>集微咨询发布《2026年LDO线性稳压器行业研究报告》 揭示国产替代新窗口</title>
-        <link>https://www.laoyaoba.com/n/1157478</link>
-        <guid>https://www.laoyaoba.com/n/1157478</guid>
-        <description>本报告梳理LDO行业供需、竞争格局与技术趋势，研判2028年前后国产化率将迈上新台阶。</description>
-        <pubDate>Thu, 17 Dec 2026 08:30:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:45:52 GMT</pubDate>
     </item>
 
 </channel>
