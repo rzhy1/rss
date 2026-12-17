@@ -4,14 +4,38 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Thu, 17 Dec 2026 07:15:50 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 07:30:50 GMT</lastBuildDate>
+
+    <item>
+        <title>从128卡超节点到万卡集群</title>
+        <link>https://www.laoyaoba.com/n/1157495</link>
+        <guid>https://www.laoyaoba.com/n/1157495</guid>
+        <description>沐曦股份曦景S600超节点支持单机柜16卡、64卡、128卡灵活配置，并以自研MetaXLink与MXMACA支撑千卡万卡集群，已在联通临港智算中心规模化部署。</description>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>存储市场转向：现货回落、合约分化、资本逆势回购</title>
+        <link>https://www.laoyaoba.com/n/1157500</link>
+        <guid>https://www.laoyaoba.com/n/1157500</guid>
+        <description>存储芯片普涨行情进入新阶段：华强北现货普遍回落，512Gb TLC晶圆单周大跌20.46%；11月NAND合约价23个月来首次下跌，DRAM涨幅收窄，终端加速去库存。股价业绩背离下，长鑫科技抛出最高50亿元回购创科创板纪录，朱一明再增持兆易创新，至少7家存储公司回购近36亿元。</description>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>特朗普：美国不卖，中国很快就能造出非常好的芯片</title>
+        <link>https://www.laoyaoba.com/n/1157499</link>
+        <guid>https://www.laoyaoba.com/n/1157499</guid>
+        <description>12月14日，美国总统特朗普在佛罗里达州就芯片出口管制表态，倾向放松对华管制。他称美政界存在禁售与售芯获利两派，自己支持自由市场，理由是不卖芯片中国也会很快造出好芯片，但也认为让中国依赖美芯对美国有一定好处。</description>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
+    </item>
 
     <item>
         <title>集微咨询发布《AI产业系列报告之网络处理器NPU（2026）》 预判国产NPU/DPU替代窗口</title>
         <link>https://www.laoyaoba.com/n/1157497</link>
         <guid>https://www.laoyaoba.com/n/1157497</guid>
         <description>本报告聚焦网络处理器NPU与流量卸载赛道，解析产业链格局、技术趋势及国产替代路径，披露核心市场规模数据。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +43,7 @@
         <link>https://www.laoyaoba.com/n/1157493</link>
         <guid>https://www.laoyaoba.com/n/1157493</guid>
         <description>美东时间12月16日，美国众议院就FY2027《国防授权法案》（NDAA）表决，以205票赞成、216票反对未能通过，受阻主因是两党在国防开支及对伊朗军事行动等问题上的分歧。文章梳理了三条后续推进路径：参议院先行通过自身版本、两党协商推出精简版NDAA、或推迟至新一届国会重新立法。MATCH、Chip Security等对华芯片管制条款前景存在变数，相关诉求或转向独立立法，也可能通过BIS行政规则先行推进，需持续关注参议院文本及精简版法案动向。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +51,7 @@
         <link>https://www.laoyaoba.com/n/1157488</link>
         <guid>https://www.laoyaoba.com/n/1157488</guid>
         <description>意法半导体收购法国Almae Technologies的InP激光器技术与产能，并与AWS达成第二项数十亿美元级协议供应CW激光器，并推出整合InP、硅光、BiCMOS与eNVM的ST Lumiere平台。在CPO市场剑指390亿美元、巨头争相锁定光源产能之际，光互连光源环节迎来新玩家。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1157485</link>
         <guid>https://www.laoyaoba.com/n/1157485</guid>
         <description>中星微成立于1999年，承担星光中国芯工程，突破芯片设计15大核心技术。其星光五号XPU芯片实现单芯片运行DeepSeek大模型，牵头制定的SVAC国标被纳入国际标准IEEE 3122-2025。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1157484</link>
         <guid>https://www.laoyaoba.com/n/1157484</guid>
         <description>近日，运动部件制造商Western获得8000万美元A轮融资。本轮融资由Andreessen Horowitz-a16z、Lightspeed Venture Partners光速全球联合领投，Valor Equity Partners、StepStone Group等多家机构参投。公司专注自研并量产无人机无刷电机与机器人一体化执行器，面向自主飞行器、人形机器人赛道。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1157482</link>
         <guid>https://www.laoyaoba.com/n/1157482</guid>
         <description>傅里叶半导体成立于2016年，是国内领先的感知智能芯片提供商，2026年3月登陆港交所主板。其车规级音频功放FS5024E实现国产化突破，已获多家新能源车企认可，量产车型覆盖一汽、广汽、奇瑞等。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1157479</link>
         <guid>https://www.laoyaoba.com/n/1157479</guid>
         <description>12月16日，中兴通讯发布公告，与长鑫科技全资子公司长鑫存储技术（香港）有限公司签署H股认购协议。长鑫香港拟以每股17.87港元认购中兴通讯约1.48亿股新H股，总金额约26.44亿港元。本次募资将全部用于算力产品研发，引入存储产业背景投资者将强化产业链协同，助力中兴“连接+算力”战略落地。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1157478</link>
         <guid>https://www.laoyaoba.com/n/1157478</guid>
         <description>本报告梳理LDO行业供需、竞争格局与技术趋势，研判2028年前后国产化率将迈上新台阶。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1157476</link>
         <guid>https://www.laoyaoba.com/n/1157476</guid>
         <description>埃隆·马斯克在 X 平台上回复一篇引用报道称 SpaceX 正在与博通公司合作开发自主人工智能芯片的帖子时表示：“这不属实”。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1157477</link>
         <guid>https://www.laoyaoba.com/n/1157477</guid>
         <description>当汽车学会“看见”黑夜、可穿戴设备学会“读懂”心跳、外骨骼机器人开始感知地形与步伐，光的角色正从照明工具演变为智能时代的“感官”。12月9日，2026艾迈斯欧司朗探索者大会（aOTF 2026）在上海举行。作为数字光电技术领导者艾迈斯欧司朗面向汽车、消费电子与工业领域的年度技术盛会，从万级像素大灯到屏下健康感知，从三维空间感知到力觉交互，会集中呈现了光学与传感技术由单一器件向系统级方案演进的清晰路径。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1157475</link>
         <guid>https://www.laoyaoba.com/n/1157475</guid>
         <description>本报告覆盖CXL产业全链条，预测2025-2030年全球CXL互连芯片市场CAGR达170.2%，国产替代路径清晰。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1157471</link>
         <guid>https://www.laoyaoba.com/n/1157471</guid>
         <description>无锡同为聚焦人形机器人关节壳体、谐波减速器柔轮等核心零部件精密加工，以微米级精度控制将关键公差稳定在±0.005mm以内，产品已批量应用于国内多家人形机器人头部企业，展现硬核制造实力。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1157470</link>
         <guid>https://www.laoyaoba.com/n/1157470</guid>
         <description>安克创新（300866.SZ）与飞利浦的无线充电专利纠纷有了新进展。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1157468</link>
         <guid>https://www.laoyaoba.com/n/1157468</guid>
         <description>路透社援引the Information当地时间12月16日报道称，Meta将于1月份面向全职员工推出每月AI token预算制。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -123,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1157467</link>
         <guid>https://www.laoyaoba.com/n/1157467</guid>
         <description>当地时间周三，美国参议院一致通过《2026年网联汽车安全法案》，拟禁止中国汽车进入美国市场，禁令将持续至至少2042年。 此前，中国外交部、商务部已就该法案明确表态，反对美方将经贸问题政治化、泛安全化。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -131,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1157466</link>
         <guid>https://www.laoyaoba.com/n/1157466</guid>
         <description>从扎根清华源头创新，到跨国并购与全球产业链赋能，之路资本及景谊明以卓越的退出回报、标志性的并购案例与长远的产业眼光，彰显了硬科技创投机构与领军投资人的标杆风范。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
     <item>
@@ -139,31 +163,7 @@
         <link>https://www.laoyaoba.com/n/1157465</link>
         <guid>https://www.laoyaoba.com/n/1157465</guid>
         <description>12月17日，市调机构Omdia在报告中指出，2026年全球半导体收入预计将达到1.9万亿美元。2026年第三季度，市场创下另一个历史新高，环比增长近19%，达到5212亿美元。前三个季度结束时，2026年全球半导体收入已突破1万亿美元大关。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>意法半导体再签亚马逊大单 激光器芯片成AI时代核心元件</title>
-        <link>https://www.laoyaoba.com/n/1157463</link>
-        <guid>https://www.laoyaoba.com/n/1157463</guid>
-        <description>欧洲芯片厂商意法半导体宣布与亚马逊云科技达成第二份多年期、价值数十亿美元的商业协议，将为其AI数据中心开发并大规模供应磷化铟（InP）连续波（CW）激光器芯片。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>Doppel获得1.5亿美元D轮融资，用于增强NFT检测能力</title>
-        <link>https://www.laoyaoba.com/n/1157456</link>
-        <guid>https://www.laoyaoba.com/n/1157456</guid>
-        <description>近日，实时跨链监控平台Doppel获得1.5亿美元D轮融资。本轮融资由9Yards Capital领投，1789 Capital、a16z等多家机构及个人投资者参投，资金将用于增强NFT欺诈与假冒产品检测能力。Doppel目前支持以太坊、Solana和Polygon NFT，后续将拓展更多区块链生态。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>Strydent获得1530万美元种子轮融资，系自主水下航行器平台提供商</title>
-        <link>https://www.laoyaoba.com/n/1157453</link>
-        <guid>https://www.laoyaoba.com/n/1157453</guid>
-        <description>近日，自主水下航行器平台提供商Strydent获得1530万美元种子轮融资。公司以小型化、低成本、可大规模蜂群部署为核心路线，核心产品包括SPEAR-1 Model 100小型AUV及Poseidon集群自主调度软件，面向海事工业、海洋科研与国家安全领域。</description>
-        <pubDate>Thu, 17 Dec 2026 07:15:50 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:30:50 GMT</pubDate>
     </item>
 
 </channel>
