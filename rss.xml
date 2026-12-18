@@ -4,14 +4,62 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Fri, 18 Dec 2026 02:46:26 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 03:04:54 GMT</lastBuildDate>
+
+    <item>
+        <title>集微咨询发布《2026年工业MCU与实时控制行业研究报告》 解析国产化替代路径</title>
+        <link>https://www.laoyaoba.com/n/1157962</link>
+        <guid>https://www.laoyaoba.com/n/1157962</guid>
+        <description>本报告梳理工业MCU行业格局、技术趋势与市场数据，研判国产化率提升路线与产业发展机遇。</description>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>集创北方交出车规显示答卷：从显示“全球第一”到车规“国内首个”</title>
+        <link>https://www.laoyaoba.com/n/1157961</link>
+        <guid>https://www.laoyaoba.com/n/1157961</guid>
+        <description>集创北方依托在显示芯片多个细分领域位列全球或中国大陆厂商第一名的市场地位，这家企业正以一颗车规级行列合一恒流LED驱动芯片ICND7301，叩开车载光影世界的大门。</description>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>国产12寸CMOS硅光产线量产破局 孛璞半导体以全光交换OCS与NPO引擎解锁AI算力互连瓶颈</title>
+        <link>https://www.laoyaoba.com/n/1157960</link>
+        <guid>https://www.laoyaoba.com/n/1157960</guid>
+        <description>孛璞半导体拥有国内稀缺的量产级硅光全产业链能力，核心团队深耕硅光行业15年以上，实现100G/lane及200G/lane硅光PIC芯片规模量产，完成国产12寸CMOS硅光产线工艺与量产验证。</description>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>深耕光学技术，欧菲光拓展“光启未来”版图</title>
+        <link>https://www.laoyaoba.com/n/1157959</link>
+        <guid>https://www.laoyaoba.com/n/1157959</guid>
+        <description>欧菲光拥有智能手机、智能汽车、新领域三大业务体系，为客户提供一站式光学光电产品技术服务。2026年发布“光启未来”战略，推动光学技术向高端化发展，截至2026年6月30日全球已获授权专利1,867件。</description>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>国产显示控制卡市占第一 宇隆科技强力赋能半导体显示面板产业链</title>
+        <link>https://www.laoyaoba.com/n/1157958</link>
+        <guid>https://www.laoyaoba.com/n/1157958</guid>
+        <description>宇隆科技专注于新型半导体显示面板领域的智能控制卡及精密功能器件相关产品的研发、生产及销售，终端广泛应用于平板、笔电、显示器、电视、手机及智能穿戴等消费电子与车载领域。根据 Frost &amp; Sullivan 数据，2024 年宇隆光电在中国显示用智能控制卡主要应用领域的市场份额约为 14%，市场排名第一。</description>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>地平线发布征程7P：迈向L4级自动驾驶的超级计算平台，2027年推向市场</title>
+        <link>https://www.laoyaoba.com/n/1157957</link>
+        <guid>https://www.laoyaoba.com/n/1157957</guid>
+        <description>在第二届地平线技术生态大会上，地平线创始人兼CEO余凯正式发布面向L4级自动驾驶的超级计算平台征程7P，计划2027年推向市场。该平台搭载BPU黎曼计算架构与原生CV ISP两大原生超级IP，实现面效比提升3倍、感知信息量提升16倍、视觉链路延时降至1/50等六项关键性能跃迁。</description>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
+    </item>
 
     <item>
         <title>【IC风云榜候选企业150】智现未来：AI赋能晶圆制造，良率分析迈入分钟级</title>
         <link>https://www.laoyaoba.com/n/1157955</link>
         <guid>https://www.laoyaoba.com/n/1157955</guid>
         <description>智现未来以知识驱动型AI智造解决方案竞逐第八届IC风云榜年度最佳解决方案奖，其YES智能良率提升系统等已在晶圆厂落地。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1157953</link>
         <guid>https://www.laoyaoba.com/n/1157953</guid>
         <description>据ixbt报道，俄罗斯总理米舒斯京在与普京会晤中表示，俄罗斯开始接收首批国产光刻机，用于微电子制造。首台量产型350纳米光刻机由泽列诺格勒纳米技术中心与白俄罗斯Planar联合研制。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1157937</link>
         <guid>https://www.laoyaoba.com/n/1157937</guid>
         <description>君正 G32S10x 亮相 2026 家电科技学术年会，详解家电端侧 AI 落地路径</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1157952</link>
         <guid>https://www.laoyaoba.com/n/1157952</guid>
         <description>12月18日，瑶芯微（上海）电子科技股份有限公司正式启动港交所公开招股。公司是国内唯一采用虚拟IDM模式开发功率器件及音频芯片的半导体企业，MEMS麦克风芯片出货量位居国内第一、全球第三，此前从重新递表到通过聆讯仅用时不足两周，上市进程推进迅速。此次募资将用于研发投入、产能扩张及战略布局。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1157951</link>
         <guid>https://www.laoyaoba.com/n/1157951</guid>
         <description>2026年12月18日，代码型闪存芯片厂商芯天下技术股份有限公司向港交所递交聆讯后资料，港股IPO进程进入关键阶段。公司是国内少数同时覆盖NOR Flash与SLC NAND Flash的Fabless芯片企业，产品覆盖多应用领域，2025年前三季度已实现扭亏为盈。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1157949</link>
         <guid>https://www.laoyaoba.com/n/1157949</guid>
         <description>微珩启元以3D堆叠DRAM-on-Logic（DoL）近存计算架构打造高带宽AI推理芯片扶光EL系列，竞逐第八届IC风云榜年度人工智能优秀创新奖。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1157948</link>
         <guid>https://www.laoyaoba.com/n/1157948</guid>
         <description>2026年12月17日，国家级专精特新“小巨人”盛凌电子正式向北京证券交易所递交招股书，IPO申请获受理。公司拟募资约5.94亿元，投向数据中心高速连接器及电源连接器生产建设、研发中心升级等项目。此次北交所上市是公司调整上市路径后的重要资本动作，将进一步夯实其在高速连接器领域的竞争优势。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1157945</link>
         <guid>https://www.laoyaoba.com/n/1157945</guid>
         <description>物奇微多模态3D视觉处理芯片WQ5008落地智慧入户、智慧厨房两大场景，为小米AI大模型智能门锁5 Max与海尔AI微蒸烤一体机提供端侧视觉算力支撑。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1157941</link>
         <guid>https://www.laoyaoba.com/n/1157941</guid>
         <description>上市一周年，优迅股份推动多产品技术开拓与落地，相干通信、数据中心、接入网、终端侧多线并进，2026年前三季度营收同比增长27.54%。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1157944</link>
         <guid>https://www.laoyaoba.com/n/1157944</guid>
         <description>​小米生态链企业秒秒测打造的米家智能温湿度计3 Pro市场表现亮眼，该产品在温湿度监测之外新增CO₂浓度检测，搭载泰凌微电子低功耗蓝牙芯片，是双方在智能传感领域的深度合作力作。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1157943</link>
         <guid>https://www.laoyaoba.com/n/1157943</guid>
         <description>第二届地平线技术生态大会近日在深圳前海举行。地平线创始人兼CEO余凯表示，2026年是HSD Together模式开启交付之年，ID. AURA T6首次OTA获超91%车主满分好评。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1157940</link>
         <guid>https://www.laoyaoba.com/n/1157940</guid>
         <description>12月16日晚，中兴通讯公告拟向长鑫存储技术（香港）有限公司发行约1.48亿股新H股，募资总额约26.44亿港元，交易完成后长鑫存储将持有中兴通讯约3%股份，国产存储与算力整机走向股权互持。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1157939</link>
         <guid>https://www.laoyaoba.com/n/1157939</guid>
         <description>2026电子信息领域标准化与产业高质量发展大会将于12月22日在北京举行，芯海科技创始人兼董事长卢国建受邀出席并发表主题演讲，分享筑基“中国芯”健康态的“芯片+AI+场景”标准化实践与产业协同探索。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
     <item>
@@ -115,55 +163,7 @@
         <link>https://www.laoyaoba.com/n/1154256</link>
         <guid>https://www.laoyaoba.com/n/1154256</guid>
         <description>晶存科技今日港交所上市 独立嵌入式存储内地第四</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>地平线余凯：车规芯片出货突破1700万套，星空6P确认正常生产发货</title>
-        <link>https://www.laoyaoba.com/n/1157936</link>
-        <guid>https://www.laoyaoba.com/n/1157936</guid>
-        <description>在第二届地平线技术生态大会上，CEO余凯宣布地平线车规芯片累计出货突破1700万套，成为中国智驾最大生态。面对2026年乘用车市场承压、DDR价格暴涨等挑战，征程6系列加速上车，其中6B海外订单破2000万，6P连续单月销量破万。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【中标】量伙半导体中标ZYCGR22011903快速退火炉RTA项目</title>
-        <link>https://www.laoyaoba.com/n/1157933</link>
-        <guid>https://www.laoyaoba.com/n/1157933</guid>
-        <description>2026年12月17日，ZYCGR22011903快速退火炉RTA项目发布中标公告，量伙半导体设备（上海）有限公司以349万元中标该项目，公告期限为自发布之日起1个工作日。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>后量子能力如何上芯片？安谋科技“山海”SPU六大亮点护航</title>
-        <link>https://www.laoyaoba.com/n/1157481</link>
-        <guid>https://www.laoyaoba.com/n/1157481</guid>
-        <description>后量子能力如何上芯片？安谋科技“山海”SPU六大亮点护航</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>暗光一闪封神 vivo S70系列今日全渠道正式开售</title>
-        <link>https://www.laoyaoba.com/n/1157931</link>
-        <guid>https://www.laoyaoba.com/n/1157931</guid>
-        <description>vivo S70系列于12月14日发布后，今日正式全渠道开售，消费者可通过线上官方商城、电商平台及线下门店购买。新机主打前后置4K闪光Live影像，依托闪光人像算法，解决暗光动态拍摄画面发灰、人物模糊等痛点，全系可搭配氙气闪柔小方灯补光。同时全系搭载8000mAh超薄蓝海电池，S70旗舰版配备湿手秒开超声波指纹2.0，兼顾影像创意、续航实力与交互体验，瞄准喜爱人像拍摄与生活记录的年轻群体。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【中标】绍兴临空硅光与半导体测试装备联合实验室设备采购I标结果公布</title>
-        <link>https://www.laoyaoba.com/n/1157930</link>
-        <guid>https://www.laoyaoba.com/n/1157930</guid>
-        <description>2026年12月17日，绍兴临空运营服务有限公司硅光与半导体测试装备联合实验室设备采购项目I标公布中标结果。广东省中科进出口有限公司以34695370元报价中标，本次采购代理机构为浙江华元工程咨询有限公司，公告期限为自发布之日起1个工作日。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【中标】太原科技大学集成电路设计与集成系统专业本科实验室建设二次项目结果公告</title>
-        <link>https://www.laoyaoba.com/n/1157929</link>
-        <guid>https://www.laoyaoba.com/n/1157929</guid>
-        <description>2026年12月17日，太原科技大学发布集成电路设计与集成系统专业本科实验室建设二次竞争性谈判项目结果公告，太原卓致科技有限公司以含税总价980000元成为成交供应商，项目采购涵盖多类集成电路实训设备及配套设施。</description>
-        <pubDate>Fri, 18 Dec 2026 02:46:26 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 03:04:54 GMT</pubDate>
     </item>
 
 </channel>
