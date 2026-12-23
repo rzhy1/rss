@@ -4,14 +4,54 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Wed, 23 Dec 2026 13:15:54 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:30:57 GMT</lastBuildDate>
+
+    <item>
+        <title>国产AI联手国产EDA取得新突破，完成百万门级芯片设计</title>
+        <link>https://www.laoyaoba.com/n/1160240</link>
+        <guid>https://www.laoyaoba.com/n/1160240</guid>
+        <description>12月22日，MiniMax宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产电子设计自动化（EDA）企业达成战略合作，布局AI芯片设计。其旗下大模型M4已借助国产EDA工具，完成一款百万门级AI加速器从代码编写到物理版图的全流程设计，并在两款FPGA硬件平台上通过验证。</description>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>年终报道丨2026全球科技趋势：AI给世界带来了什么</title>
+        <link>https://www.laoyaoba.com/n/1160239</link>
+        <guid>https://www.laoyaoba.com/n/1160239</guid>
+        <description>12月22日电　年终报道｜2026全球科技趋势：AI给世界带来了什么</description>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>OpenAI向合作伙伴开放新模型GPT-Ada</title>
+        <link>https://www.laoyaoba.com/n/1160238</link>
+        <guid>https://www.laoyaoba.com/n/1160238</guid>
+        <description>美国开放人工智能研究中心（OpenAI）21日宣布，启动名为Voyager的合作计划，向部分企业和科研机构开放新款人工智能模型GPT-Ada。</description>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>三星、SK海力士据报将内存芯片长期供货协议延长至7年 客户锁定供应至2033年</title>
+        <link>https://www.laoyaoba.com/n/1160236</link>
+        <guid>https://www.laoyaoba.com/n/1160236</guid>
+        <description>12 月 23 日消息，据外媒报道，应全球大型科技企业的需求，三星存储、SK 海力士已经将内存芯片长期供货协议（LTA）最长期限由原先的 5 年延长至 7 年，部分客户直接把原有协议续约两年。美光此前也跟进调整，将长期供货对应的收入确认周期拉长至 7 年，以响应客户提前锁定存储供给的诉求。</description>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>三星电子2027年营业利润目标约580万亿韩元 较今年预期增长逾五成</title>
+        <link>https://www.laoyaoba.com/n/1160233</link>
+        <guid>https://www.laoyaoba.com/n/1160233</guid>
+        <description>12 月 23 日，据韩国媒体报道，三星电子内部已经将 2027 年营业利润目标设定在约 580 万亿韩元，相关方案已向主要管理层汇报。对比市场对其 2026 年营业利润约 380 万亿韩元的一致预期，该目标增幅达到 52.6%，一旦落地，将创下三星电子成立以来营业利润新高。</description>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
+    </item>
 
     <item>
         <title>Anthropic：预计具备自我改进能力的AI将在明年夏季问世</title>
         <link>https://www.laoyaoba.com/n/1160228</link>
         <guid>https://www.laoyaoba.com/n/1160228</guid>
         <description>12月22日，据财联社报道，Anthropic预计具备自我改进能力的AI将在明年夏季问世，未来六个月内AI系统将能在无人干预下自行构建和升级。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1160227</link>
         <guid>https://www.laoyaoba.com/n/1160227</guid>
         <description>12月22日，Omdia最新研究显示，2026年第三季度中国大陆地区PC出货量同比下降9%，创下自2024年第一季度以来最大降幅。其中台式机和笔记本电脑出货量分别降至300万台和730万台，平板电脑出货量同比下滑26%至650万台。Omdia预计，供应链成本压力短期内仍将持续，2027年中国大陆地区PC出货量将进一步下降14%，平板电脑出货量下降6%。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1160226</link>
         <guid>https://www.laoyaoba.com/n/1160226</guid>
         <description>12 月 17 日，歌尔与艾为电子联合举办「歌启声境，艾筑芯章」技术交流日活动，双方团队齐聚一堂，围绕前沿芯片技术、创新应用方案开展深度交流，共探智能硬件、AI 交互领域协同创新实践。深耕高性能数模混合信号、电源管理与信号链 IC 设计十八载，艾为电子打造声、光、电、射、手五大产品矩阵，拥有 40+ 产品子类、近 2000 款产品，落地消费电子、工业互联、汽车等多元市场</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1160225</link>
         <guid>https://www.laoyaoba.com/n/1160225</guid>
         <description>12月22日 Kimi今日发布首个Flash模型Kimi K3.2 Flash，主打速度、成本与性能之间的平衡，支持100万tokens上下文及原生图片、视频输入。该模型即日起陆续上线Kimi Work、Kimi Code、Kimi.com和Kimi App，预计24小时内覆盖全量用户；API将在未来几周上线，模型权重也将开放。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1160223</link>
         <guid>https://www.laoyaoba.com/n/1160223</guid>
         <description>12月22日，Anthropic在12月21日发布的试点总结中披露，其针对前沿AI模型的14天“等待期”已完成首轮测试，新模型在等待期内可用于安全工作，但不得用于能力研究；等待期间，模型8的计算使用量中仅0.3%流向能力开发，前代模型7在投入使用前14天的这一比例为12%，降幅约98%。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1160215</link>
         <guid>https://www.laoyaoba.com/n/1160215</guid>
         <description>12 月 23 日，杭氧股份（002430.SZ）发布公告，公司董事会审议通过合肥电子大宗气项目投资议案，拟新建包含两套 PNG50K 制氮设备的大宗气站及配套纯化检测设施，项目一期投资上限 5 亿元，供气期限 15 年，项目由合肥杭氧电子气体有限公司作为实施主体负责建设运营。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1160212</link>
         <guid>https://www.laoyaoba.com/n/1160212</guid>
         <description>在武汉TCL空调工厂，一场6G进工厂的试验正在展开。湖北移动长江研究院5GA/6G项目团队探索把通信、感知、算力和人工智能（AI）融为一张网，让无线网络走进核心生产控制环。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1160211</link>
         <guid>https://www.laoyaoba.com/n/1160211</guid>
         <description>近日，上海米莱芯程半导体有限公司发生工商变更，新增一批重量级投资方，包括中芯聚源、民银国际、华控基金、正和颢源、创景资本、霜叶创投以及浙江英孚控股有限公司，产业资本持续加码国产 DUV 光刻机赛道。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1160209</link>
         <guid>https://www.laoyaoba.com/n/1160209</guid>
         <description>12 月 23 日，兴森科技（002436.SZ）发布公告，公司董事会审议通过增资议案，拟以广州兴森半导体有限公司投前估值 27.76 亿元为基准，向其增资不超过 5 亿元，资金可根据项目进度分期落地。增资完成后，广州兴森注册资本将由 22.05 亿元提升至不超过 26.02 亿元，上市公司持股比例由 84.4429% 上升至不超过 86.8176%，标的公司仍为兴森科技控股子公司。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1160204</link>
         <guid>https://www.laoyaoba.com/n/1160204</guid>
         <description>2026 年12 月，博通集成电路（上海）股份有限公司（简称“博通集成”，603068.SH）宣布正式布局 IPC（网络摄像机）行业，深圳市创泽视科技有限公司（简称“创泽视”）成为博通集成在该行业的首家整机合作伙伴。这是博通集成首次将 IPC 作为独立业务方向对外拓展，创泽视负责首批四款产品的整机研发与量产落地。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1160207</link>
         <guid>https://www.laoyaoba.com/n/1160207</guid>
         <description>OpenAI于美国当地时间12月21日宣布推出Voyager计划，向部分企业和研究机构提供前沿AI模型及相关技术能力。该计划首款开放的模型为GPT-Ada，可用于探索芯片设计、软件开发和机器人控制等任务。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1160206</link>
         <guid>https://www.laoyaoba.com/n/1160206</guid>
         <description>12 月 23 日，英集芯（688209.SH）发布公告，公司拟通过协议转让、公开进场交易、定向转增等一揽子交易方式，取得厦门亿芯源半导体科技有限公司 65% 股权，合计交易对价 6.48 亿元。交易完成后，英集芯将实现对亿芯源的控制，并将其纳入合并报表范围，正式切入高速光通信芯片、激光雷达芯片赛道，拓宽芯片业务版图。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1160205</link>
         <guid>https://www.laoyaoba.com/n/1160205</guid>
         <description>12月21日，汤臣倍健发布对外投资暨关联交易进展公告。公司及子公司此前共投资Moonshot AI Ltd及/或其关联方、联营公司或重组后主体约1.75亿元人民币。因Moonshot AI实施股权架构重组，投资标的变更为北京月之暗面科技股份有限公司，公司及子公司的投资金额、持股比例及会计确认方式未发生变化。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1160203</link>
         <guid>https://www.laoyaoba.com/n/1160203</guid>
         <description>近日，有媒体援引知情人士消息报道，马斯克旗下 SpaceX 有望成为英伟达最大客户，预计其 2027 年芯片采购金额将达到约 2500 亿美元，占英伟达同期 7000 亿美元预期销售额的三分之一以上。庞大的采购体量背后，是 SpaceX AI 业务的高速扩张；与此同时，马斯克一边依托和英伟达的长期合作拿到优先供货、返利等便利，一边持续寻找替代方案、重金布局自主芯片制造，试图降低供应链风险。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
     <item>
@@ -123,47 +163,7 @@
         <link>https://www.laoyaoba.com/n/1160201</link>
         <guid>https://www.laoyaoba.com/n/1160201</guid>
         <description>12 月 23 日晚间，羲禾科技（688815.SH）发布上市公告提示性公告，公司首次公开发行股票将于2026 年 12 月 25 日在上海证券交易所科创板正式挂牌上市。公告同时披露发行核心参数，并重点提示多项交易风险，该股票上市首日即可纳入融资融券标的。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>多项成果亮相2026高校科技成果交易会</title>
-        <link>https://www.laoyaoba.com/n/1160199</link>
-        <guid>https://www.laoyaoba.com/n/1160199</guid>
-        <description>2026高校科技成果交易会21日在重庆开幕。本届科交会以“校企协同，金融赋能，共促科创产创深度融合”为主题，共吸引700余所高校、4000余家企业参会，多项成果在会上亮相。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>斯迪克推出超10亿元增资方案 加码磁存储、MLCC离型膜、高端BOPET基膜扩产</title>
-        <link>https://www.laoyaoba.com/n/1160198</link>
-        <guid>https://www.laoyaoba.com/n/1160198</guid>
-        <description>12 月 23 日晚间，功能性材料企业斯迪克（300806.SZ）发布公告，公司拟通过现金增资、债转股、资产划转增资等多种方式，向三家子公司实施增资，合计为磁存储介质、高端 MLCC 离型膜、高端功能性 BOPET 基膜等重点扩产项目筑牢资金底座，优化各主体资产负债结构，推进高端膜材料产能建设落地。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>芯联资本领投澜昆微电子Pre-A轮融资，共推国产光互连产业化</title>
-        <link>https://www.laoyaoba.com/n/1160186</link>
-        <guid>https://www.laoyaoba.com/n/1160186</guid>
-        <description>近日，澜昆微电子已完成最新一轮数亿元Pre-A轮融资，由芯联资本、达晨财智领投，国中资本、德同资本与京国瑞跟投，锦秋基金、隆湫资本等老股东连续每轮追加投资。芯联资本创始合伙人袁锋随着AI算力基础设施从单芯片性能竞争迈向集群级效率竞争，光互连正由传统可插拔光模块向NPO、CPO及芯片级光I/O加速演进，产业核心价值也逐步向光电协同设计、特色工艺与异质集成等环节延伸。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>芯海微电子获得1.06亿人民币B轮融资，系高端IC封装测试服务商</title>
-        <link>https://www.laoyaoba.com/n/1160196</link>
-        <guid>https://www.laoyaoba.com/n/1160196</guid>
-        <description>芯海微电子完成1.06亿人民币B轮融资。其中协创数据拟出资1100万元参与增资，增资完成后持有芯海微电子10.04%股权。芯海微电子是一家高端IC封装测试服务商，专注先进封装与测试服务，提供一体化解决方案。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>机构：印度智能手机出货量预计2026年同比下降17%</title>
-        <link>https://www.laoyaoba.com/n/1160192</link>
-        <guid>https://www.laoyaoba.com/n/1160192</guid>
-        <description>日，市场研究机构 Counterpoint 发布最新预测报告，印度智能手机出货量预计在 2026 年同比下滑 17%，2027 年继续同比下降 4%，市场将连续两年收缩。报告同时警示，内存成本上行将重塑印度手机价格结构，2027 年初或将再度迎来一轮涨价潮。</description>
-        <pubDate>Wed, 23 Dec 2026 13:15:54 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 13:30:57 GMT</pubDate>
     </item>
 
 </channel>
