@@ -4,14 +4,70 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Mon, 28 Dec 2026 07:30:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:45:55 GMT</lastBuildDate>
+
+    <item>
+        <title>卡位开源生态，沐曦交出“2026答卷”</title>
+        <link>https://www.laoyaoba.com/n/1162117</link>
+        <guid>https://www.laoyaoba.com/n/1162117</guid>
+        <description>12月26日，MACA开源年会2026在北京举行。沐曦将MXMACA软件栈开源提升至战略层面，2026年开源项目超70个、GPU卡时超50万、API调用超2亿次，两批80个“种子计划”项目获扶持。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>Nixu 就两项美国专利在得州对亚马逊发起云网络诉讼</title>
+        <link>https://www.laoyaoba.com/n/1162125</link>
+        <guid>https://www.laoyaoba.com/n/1162125</guid>
+        <description>专利变现公司SIM IP旗下部门Nixu于2026年7月在UPC米兰分庭起诉四家AWS实体后，又向美国得克萨斯州西区联邦地区法院起诉AWS，主张其VPC IPAM和EC2私有地址分配功能侵犯两项涉及云网络IP开通的美国专利。Nixu援引亚马逊自身专利审查中对其专利的引用，主张故意侵权，若成立赔偿可增至三倍，并请求永久禁令。该案显示专利变现公司在欧美同时施压、寻求一揽子和解的策略。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>迪士尼在统一专利法院再遭视频专利侵权诉讼：佳能发起新案</title>
+        <link>https://www.laoyaoba.com/n/1162124</link>
+        <guid>https://www.laoyaoba.com/n/1162124</guid>
+        <description>华特迪士尼在多个司法辖区接连卷入视频专利诉讼，原告包括爱立信、华为、交互数字等头部专利持有方。近日，佳能向统一专利法院慕尼黑地方庭起诉迪士尼，主张专利EP2805507遭侵权。此前M&amp;K、Tagivan II及韩国电子通信研究院已在杜塞尔多夫地方庭对迪士尼提起新诉讼，涉案专利均围绕HEVC/H.265核心视频编码技术，据称代表Access Advance旗下VDP专利池。迪士尼正面临多个专利池许可方的多重压力。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>惠普、联想、甲骨文、SpaceX 加入 AI 专利交叉许可联盟 SAIL</title>
+        <link>https://www.laoyaoba.com/n/1162122</link>
+        <guid>https://www.laoyaoba.com/n/1162122</guid>
+        <description>共享人工智能许可联盟SAIL宣布新增惠普、联想、甲骨文三家成员，SpaceX（含其AI开发主体SpaceXSI及社交平台X）也已加入，联想与甲骨文将派代表进入理事会。该联盟由Anthropic、Meta、微软等发起，成员间互相授予基础大模型相关专利的非独占许可，旨在推动AI专利协同授权，降低诉讼风险，加速基础AI技术研发。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>海牙法院依 BSH 判例对中国专利案行使管辖权</title>
+        <link>https://www.laoyaoba.com/n/1162121</link>
+        <guid>https://www.laoyaoba.com/n/1162121</guid>
+        <description>海牙地区法院援引欧盟法院BSH判例，在IHC诉HK International一案中对荷兰被告被诉侵犯两项中国专利的案件行使管辖权。法院认定，被告以专利无效抗辩时，管辖权可覆盖中国专利效力问题，但认定仅约束本案双方，且立案后启动的中国无效程序不妨碍其行使管辖权。实体层面，原告IHC未能充分举证被告在中国实施侵权，两项侵权诉请被驳回，法院未继续审理专利效力问题。若侵权成立是否中止审理、等待中国无效程序结果，仍无定论。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>订单排到2035：载板进入“十年长约时代”，定价权彻底易手</title>
+        <link>https://www.laoyaoba.com/n/1162119</link>
+        <guid>https://www.laoyaoba.com/n/1162119</guid>
+        <description>揖斐电宣布载板订单排至2035年，2030年后才投产的新厂亦已售罄，行业正复制晶圆代工“预付款锁产能”模式：英伟达等巨头以合计约50亿美元预付款锁定供应，长约化改写议价与客户规则。中国台湾载板厂商欣兴、景硕、臻鼎2027年起的新产能，成为承接外溢订单的关键变量。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>特拉华法院下调 TOT 诉苹果 3G 专利赔偿金至 2 美元</title>
+        <link>https://www.laoyaoba.com/n/1162118</link>
+        <guid>https://www.laoyaoba.com/n/1162118</guid>
+        <description>2025年6月，特拉华州陪审团裁定苹果侵犯TOT Power Control一项3G功率控制专利，判赔1.107亿美元。近日，Noreika法官支持苹果动议，撤销全部实质损害赔偿，改为合计2美元名义赔偿，但维持侵权成立与第'865号专利有效的认定。TOT或上诉至联邦巡回上诉法院。该判决援引Rex Medical案判例，也影响TOT诉三星、LG的平行诉讼。</description>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
+    </item>
 
     <item>
         <title>浙江舟山4.5亿元芯片封装测试项目，预计明年建成</title>
         <link>https://www.laoyaoba.com/n/1162112</link>
         <guid>https://www.laoyaoba.com/n/1162112</guid>
         <description>位于定海高端制造产业园的芯植微芯片封装测试项目是定海首个半导体项目，用地23.7亩，总投资约4.5亿元。项目计划明年12月建成，2028年6月投产，达产后预计年产值约2.8亿元，将建设12万片/年DDIC晶圆测试封装产线及5万片/年DDR测试产线</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1162108</link>
         <guid>https://www.laoyaoba.com/n/1162108</guid>
         <description>胜科纳米作为主要起草单位深度参与两项家用电器专用智能控制国家标准（修订版）修订，公司前沿技术总监当选激光显示器件分标委副秘书长。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1162107</link>
         <guid>https://www.laoyaoba.com/n/1162107</guid>
         <description>由集微创新产业基地主办的「科漂午后谈」科创人才创业经验分享会，将于2026年12月31日14:00—16:00在中安创谷一期B2栋3层举行。活动呼应科大硅谷「科漂」品牌，拟邀科创创业者围绕创业路上的关键抉择与踩坑复盘展开分享，圆桌对话聚焦技术人如何跨越从实验室到市场的鸿沟，会后设自由交流与简餐环节。活动面向科创创业者与核心技术人才，限额15—25人，报满即止。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1162100</link>
         <guid>https://www.laoyaoba.com/n/1162100</guid>
         <description>日月光投控上调2026年全年营收预期，超过先前35亿美元的预估，一般业务将年增20％，远高于先前13％的预估，整体封测业务营收将年增35％。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1162094</link>
         <guid>https://www.laoyaoba.com/n/1162094</guid>
         <description>台积电2027年涨价方案已经确定，将根据客户采用工艺与用量涨价，先进制程涨幅约5-10%。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1162090</link>
         <guid>https://www.laoyaoba.com/n/1162090</guid>
         <description>柔性PCB制造商Elephantech近日获得F轮融资，投资方包括Globis Capital Partners、华兴Alpha、ANRI、三菱电机等多家机构。公司专注于电子电路制造技术创新，通过电镀技术将打印的金属放大。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1162088</link>
         <guid>https://www.laoyaoba.com/n/1162088</guid>
         <description>近日，芯片集成光开关研发商质禾科技获得数亿人民币A轮融资。本轮融资由高瓴创投领投，中方财团、达晨财智、嘉御资本参投。质禾科技基于自建氮化硅工艺平台，聚焦AI数据中心等领域光互连技术，提供下一代全光互联方案。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1162085</link>
         <guid>https://www.laoyaoba.com/n/1162085</guid>
         <description>12月15日，河北省6G产业创新发展专题推进会在雄安新区召开。会议提出，河北作为工业和信息化部6G创新发展部省协同试点首批省份，将构建“一核引领、多点联动、全链条协同”的6G创新发展格局，打造全国领先的6G+空天信息和卫星互联网创新发展示范区；聚焦星地融合、通感智能等方向，争取国家重大科研任务、创新平台、优质资源落地；打造示范场景，推动产业集聚，打造空天信息和卫星互联网产业集群。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1162081</link>
         <guid>https://www.laoyaoba.com/n/1162081</guid>
         <description>近日，爱分析发布《2026 爱分析·工业智能体厂商全景报告》，智现未来凭借在工业AI Agent领域的技术积淀与标杆场景落地成果，成功入选工业智能体厂商全景名录。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1162079</link>
         <guid>https://www.laoyaoba.com/n/1162079</guid>
         <description>近日，搭载黑芝麻智能解决方案的星程智能 DR5 智能物流机器人通过了新加坡一头部公共交通运营商的试点验证（POC）。未来，这里零件的搬运工作可能迎来“无人化”升级。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1162082</link>
         <guid>https://www.laoyaoba.com/n/1162082</guid>
         <description>特朗普宣布将不签署《2026年出口管制现代化法案》，但任其自动生效。文章指出，这并非否决而是'不签不退'，两院票数均超三分之二，否决也难被推翻。其公开理由包括：现有法律已足够、法案冲击中美关系、反制将损害美国农民、刚性管制反而加速中国自主化。深层原因涉及府会权限之争、农业州选情与产业界反对。法案生效后，行政部门或通过执行细节稀释其冲击，中方反制几成定局，'斗而不破'仍是主基调。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1162077</link>
         <guid>https://www.laoyaoba.com/n/1162077</guid>
         <description>芯旺微电子推出面向KungFu 32位指令集MCU开发的Agent Skill，打通编译、烧录、调试三大高频环节，让AI真正接得上工具链、下得了开发板。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
     <item>
@@ -107,63 +163,7 @@
         <link>https://www.laoyaoba.com/n/1162070</link>
         <guid>https://www.laoyaoba.com/n/1162070</guid>
         <description>近日，三星电子公布了其下一代移动应用处理器（AP）——Exynos 2700的详细规格，该芯片采用三星第二代2nm工艺制造。该芯片最显著的变化在于其封装架构，采用了并排（Side-by-Side，简称 SbS）封装技术，将两颗芯片并列放置，有助于AP的散热。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>Avartha获得700万美元种子轮融资，系AI智能体研发商</title>
-        <link>https://www.laoyaoba.com/n/1162049</link>
-        <guid>https://www.laoyaoba.com/n/1162049</guid>
-        <description>近日，AI智能体研发商Avartha获得700万美元种子轮融资，由Air Street Capital及个人投资者投资。Avartha面向语音AI企业、呼叫中心等提供全栈AI平台与相关产品，解决实时对话场景的大模型延迟难题。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>雷信空天获得种子轮融资，专注于卫星通信技术研发</title>
-        <link>https://www.laoyaoba.com/n/1162048</link>
-        <guid>https://www.laoyaoba.com/n/1162048</guid>
-        <description>近日，专注于卫星通信相关技术研发与应用的高科技企业雷信空天获得种子轮融资，由黑水磐石投资。公司围绕卫星通信信号处理等核心技术，积极拓展商业航天、低空经济等新兴领域应用场景。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>H2Corporation获得1420万美元A轮融资，系建筑科技AI服务商</title>
-        <link>https://www.laoyaoba.com/n/1162046</link>
-        <guid>https://www.laoyaoba.com/n/1162046</guid>
-        <description>近日，建筑科技AI服务商H2Corporation获得1420万美元A轮融资，由Brick &amp; Mortar Ventures、NEA恩颐投资联合领投，多家机构参投。公司专注建筑材料流通与工程报价场景，核心产品为AISekisan Platform，可提升建材企业供应链协同效率。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>无限镜元MirroS获天使轮融资，累计融资超亿美元</title>
-        <link>https://www.laoyaoba.com/n/1162045</link>
-        <guid>https://www.laoyaoba.com/n/1162045</guid>
-        <description>近日，无限镜元MirroS宣布完成三轮累计超亿美元融资，新一轮为天使轮，投资方包括禾赛科技、达晨财智、国开金融、理想汽车、中关村科学城基金等。公司专注于世界模型与物理递归自我进化领域，致力于构建下一代智能基础设施。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>子念科技完成数千万人民币天使+轮融资，专注角色机器人研发</title>
-        <link>https://www.laoyaoba.com/n/1162042</link>
-        <guid>https://www.laoyaoba.com/n/1162042</guid>
-        <description>近日，子念科技宣布完成数千万人民币天使+轮融资，由顺为资本独家投资。本轮融资将主要用于角色机器人产品研发及全球市场拓展。子念科技专注于角色机器人研发，以“让所有IP角色动起来”为愿景，推动角色从静态收藏走向动态互动。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【产业资本快讯】腾讯优图研究员倪辉宣布离职 优图实验室撤销并入CSIG</title>
-        <link>https://www.laoyaoba.com/n/1162039</link>
-        <guid>https://www.laoyaoba.com/n/1162039</guid>
-        <description>腾讯日前撤销优图实验室，相关业务与团队并入CSIG云产品三部及其他部门。原优图实验室副总经理吴运声调任云产品三部副总经理，保留企业中台产品部副总经理职责；腾讯优图研究员倪辉将于2027年1月15日离职。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>象帝先GPU总经理张珩：从「画世界」到「看懂世界」｜36氪WISE2026商业之王大会</title>
-        <link>https://www.laoyaoba.com/n/1162037</link>
-        <guid>https://www.laoyaoba.com/n/1162037</guid>
-        <description>象帝先GPU总经理张珩在36氪WISE2026商业之王大会发表演讲，阐述GPU从图形渲染到智能计算的演进路径，以及面向具身智能与端侧自我学习的产品规划。</description>
-        <pubDate>Mon, 28 Dec 2026 07:30:56 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:55 GMT</pubDate>
     </item>
 
 </channel>
