@@ -4,14 +4,54 @@
 <title>集微网 - 最新</title>
 <link>https://www.laoyaoba.com/jwnews</link>
 <description>GitHub Actions 自动生成 RSS</description>
-<lastBuildDate>Wed, 30 Dec 2026 01:00:54 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 01:19:59 GMT</lastBuildDate>
+
+    <item>
+        <title>【成交】熠铎科技年产210万片12吋半导体玻璃载板桩基工程设备租赁采购结果公布</title>
+        <link>https://www.laoyaoba.com/n/1163038</link>
+        <guid>https://www.laoyaoba.com/n/1163038</guid>
+        <description>2026年12月29日，中煤浙江地质集团有限公司发布熠铎科技年产210万片12吋半导体玻璃载板桩基工程设备租赁采购项目（项目编号：ZMZJ06CG20260054）的成交结果，苏州悦成泽工程有限公司为该项目成交供应商。</description>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>不靠RTK、不用激光雷达：基于AX8910的爱芯元智双目VSLAM割草机方案</title>
+        <link>https://www.laoyaoba.com/n/1163036</link>
+        <guid>https://www.laoyaoba.com/n/1163036</guid>
+        <description>爱芯元智基于AX8910推出双目VSLAM割草机方案，以双目相机加IMU替代RTK与激光雷达，实现边走边建图与实时定位。方案依托AX8910的12T NPU算力与多路ISP，在端侧运行双目深度、特征匹配与语义分割，具备成本低、尺度天然已知、定位感知一体化、多机不互扰等优势。实测平面ATE RMSE为0.100m，10Hz跟踪输出，NPU占用43.3%，端到端延迟约134ms，满足割草场景区域定位与边界确认需求。</description>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【中标】双温区高真空一体化封装设备（重新招标）中标候选人公示</title>
+        <link>https://www.laoyaoba.com/n/1163035</link>
+        <guid>https://www.laoyaoba.com/n/1163035</guid>
+        <description>2026年12月29日，中国电子科技集团公司第二十六研究所发布双温区高真空一体化封装设备重新招标项目的中标候选人公示，公示期至2027年01月04日。本次招标共产生3名中标候选人，排序首位的为诚联恺达（河北）科技股份有限公司，报价186万元，所有候选人均满足招标文件相关要求。</description>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>中标：芯钛半导体湿法设备研发制造项目环评服务中选</title>
+        <link>https://www.laoyaoba.com/n/1163034</link>
+        <guid>https://www.laoyaoba.com/n/1163034</guid>
+        <description>2026年12月29日，芯钛半导体（无锡）有限公司发布半导体湿法设备研发制造项目编制建设项目环境影响报告书（表）中介服务中选公告。该项目通过无锡市网上中介服务超市以直接选取方式确定中选机构，中选方为无锡柯铭环保科技有限公司，中选金额3.0万元，服务周期30天。</description>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
+    </item>
+
+    <item>
+        <title>【预成交】武汉新芯工艺设备扩充2026工艺及特气管道成交候选人公示</title>
+        <link>https://www.laoyaoba.com/n/1163033</link>
+        <guid>https://www.laoyaoba.com/n/1163033</guid>
+        <description>2026年12月29日，中电国际供应链（北京）有限公司就中国电子系统工程第四建设有限公司武汉新芯工艺设备扩充2026项目工艺管道、特气管道标段发布成交候选人公示。本次招标编号为SDSY-2026-12-10004，公示周期为2026年12月25日至28日，共4家供应商入围候选人名单。</description>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
+    </item>
 
     <item>
         <title>【中标】中国科学院半导体研究所激光器腔面钝化设备采购项目中标公告</title>
         <link>https://www.laoyaoba.com/n/1163032</link>
         <guid>https://www.laoyaoba.com/n/1163032</guid>
         <description>2026年12月29日，中国科学院半导体研究所发布激光器腔面钝化设备采购项目中标公告，确定费勉仪器科技（南京）有限公司为中标供应商，中标金额为1092.5万元。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -19,7 +59,7 @@
         <link>https://www.laoyaoba.com/n/1163031</link>
         <guid>https://www.laoyaoba.com/n/1163031</guid>
         <description>2026年12月29日，半导体设备采购项目中标结果公示发布，本次公示的具体正文内容以配套图片形式呈现。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -27,7 +67,7 @@
         <link>https://www.laoyaoba.com/n/1163030</link>
         <guid>https://www.laoyaoba.com/n/1163030</guid>
         <description>2026年12月28日，邳州市人民政府批准江苏华兴光电科技股份有限公司半导体外延片制造项目用地挂牌出让成交，成交价格697.08万元，项目位于邳州市辽河西路以北、汉江路以西，供应面积3.520606公顷，土地使用年限30年。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -35,7 +75,7 @@
         <link>https://www.laoyaoba.com/n/1163029</link>
         <guid>https://www.laoyaoba.com/n/1163029</guid>
         <description>2026年12月28日，上海易卜半导体有限公司发布晶圆级甲酸回流焊设备招标无效公告，本次公开招标无中标人，招标由上海机电设备招标有限公司代理。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -43,7 +83,7 @@
         <link>https://www.laoyaoba.com/n/1163028</link>
         <guid>https://www.laoyaoba.com/n/1163028</guid>
         <description>2026年12月28日，黑龙江省发布牡丹江市高性能半导体镀膜设备及产品生产项目EPC总承包（二期）中标结果公告，正式公布该项目二期EPC总承包的中标相关结果。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -51,7 +91,7 @@
         <link>https://www.laoyaoba.com/n/1163026</link>
         <guid>https://www.laoyaoba.com/n/1163026</guid>
         <description>AI 算力需求持续攀升，带动 GPU 与高带宽存储芯片（HBM）同步扩产，半导体产业对极紫外光（EUV）光刻设备的需求也跟着升高。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -59,7 +99,7 @@
         <link>https://www.laoyaoba.com/n/1163025</link>
         <guid>https://www.laoyaoba.com/n/1163025</guid>
         <description>意大利因担心市场需求不足，将放弃竞标欧盟大型AI 数据中心补助。奥地利也未投标，德国则有厂商因盈利疑虑退出竞标团队。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -67,7 +107,7 @@
         <link>https://www.laoyaoba.com/n/1163024</link>
         <guid>https://www.laoyaoba.com/n/1163024</guid>
         <description>杭州云栖极耀科技有限公司（下称“云栖极耀”）近日发生工商变更，新增长鑫科技（688825）全资子公司长鑫芯聚股权投资（安徽）有限公司（下称“长鑫芯聚”）等为股东，注册资本增至186.298万元。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -75,7 +115,7 @@
         <link>https://www.laoyaoba.com/n/1163023</link>
         <guid>https://www.laoyaoba.com/n/1163023</guid>
         <description>马斯克（Elon Musk）在内5位美国主要人工智能（AI）公司首席执行官，预计明年2月9日赴众议院作证。这将显示即将掌握国会多数席次的民主党，打算以多强硬的态度监管该产业。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -83,7 +123,7 @@
         <link>https://www.laoyaoba.com/n/1163022</link>
         <guid>https://www.laoyaoba.com/n/1163022</guid>
         <description>华府制定的政策，从来不会只留在华府，最终总会反映在产品开发蓝图、供应链乃至企业的资产负债表上。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -91,7 +131,7 @@
         <link>https://www.laoyaoba.com/n/1163021</link>
         <guid>https://www.laoyaoba.com/n/1163021</guid>
         <description>研调机构TrendForce预估，2027年第一季度传统型DRAM合同价季涨幅将收敛至3％～8％，NAND Flash则将步入供过于求格局，合同价转为季减3％～8％，其中以晶圆跌幅最深。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -99,7 +139,7 @@
         <link>https://www.laoyaoba.com/n/1163027</link>
         <guid>https://www.laoyaoba.com/n/1163027</guid>
         <description>长鑫科技子公司入股等离子体光源研发商云栖极耀</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -107,7 +147,7 @@
         <link>https://www.laoyaoba.com/n/1162681</link>
         <guid>https://www.laoyaoba.com/n/1162681</guid>
         <description>一期投资超30亿！惠科全色系M-LED新型显示芯片项目点亮</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -115,7 +155,7 @@
         <link>https://www.laoyaoba.com/n/1162596</link>
         <guid>https://www.laoyaoba.com/n/1162596</guid>
         <description>概伦电子拟斥2000万-4000万元回购股份</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
     <item>
@@ -123,47 +163,7 @@
         <link>https://www.laoyaoba.com/n/1162594</link>
         <guid>https://www.laoyaoba.com/n/1162594</guid>
         <description>德国零部件破产名单再添三家</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>【登陆】昆仑新能源材料正式登陆港交所</title>
-        <link>https://www.laoyaoba.com/n/1162590</link>
-        <guid>https://www.laoyaoba.com/n/1162590</guid>
-        <description>昆仑新能源材料正式登陆港交所</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>瑶芯微港股上市首日大涨100%，MEMS麦克风芯片全球第三</title>
-        <link>https://www.laoyaoba.com/n/1162588</link>
-        <guid>https://www.laoyaoba.com/n/1162588</guid>
-        <description>瑶芯微港股上市首日大涨100%，MEMS麦克风芯片全球第三</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>下一代HBM 开战！SK海力士明年推3D堆叠DRAM 原型正面交锋三星美光</title>
-        <link>https://www.laoyaoba.com/n/1162486</link>
-        <guid>https://www.laoyaoba.com/n/1162486</guid>
-        <description>韩国经济日报引述产业消息人士报道，SK海力士计划明年推出其3D堆叠DRAM原型产品，命名为sHBM，正式加入三星电子与美光科技开发这项技术的竞赛。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>AI芯片愈做愈复杂！英伟达重整关键测试部门</title>
-        <link>https://www.laoyaoba.com/n/1162482</link>
-        <guid>https://www.laoyaoba.com/n/1162482</guid>
-        <description>据《商业内幕》周一 引述知情人士报道，随着人工智能芯片设计日益复杂，英伟达正重整负责芯片测试的关键工程部门，扩大主管职责，以改善团队管理。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
-    </item>
-
-    <item>
-        <title>中国科学院微电子所博士生李旭帆荣获IEEE EDS博士生奖学金</title>
-        <link>https://www.laoyaoba.com/n/1162945</link>
-        <guid>https://www.laoyaoba.com/n/1162945</guid>
-        <description>第 72届IEEE国际电子器件会议（IEDM）近日在美国旧金山举行。在此期间，中国科学院微电子研究所博士研究生李旭帆获颁2026年度 IEEE电子器件学会博士生奖学金（IEEE EDS PhD Student Fellowship） ， 成为该奖项 2001年设立以来中国科学院首位获此殊荣的博士研究生 。根据学会安排，《 IEEE EDS Newsletter》将对其获奖情况及科研工作进行专题报道。</description>
-        <pubDate>Wed, 30 Dec 2026 01:00:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:19:59 GMT</pubDate>
     </item>
 
 </channel>
